@@ -22679,7 +22679,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     const shimRoute = typeof window !== "undefined" && window.instinctFile && window.instinctFile.initialRoute ? String(window.instinctFile.initialRoute) : "";
     const initialPath = typeof window !== "undefined" && window.location ? window.location.pathname : shimRoute.split("?")[0] || "/";
     const known = ["/search", "/saved", "/bridal", "/evening", "/ateliers", "/atelier", "/dress", "/about", "/contact", "/dashboard"];
-    const startRoute = known.find((path) => initialPath.startsWith(path)) ?? "/";
+    const startRoute = known.find((path) => initialPath === path || initialPath.startsWith(path + "/") || initialPath.startsWith(path + "?")) ?? "/";
     const query = (typeof window !== "undefined" && window.location ? window.location.search : "") + shimRoute;
     const [lang, setLang] = (0, import_react30.useState)(/[?&]lang=ar/.test(query) ? "ar" : "en");
     const [route, setRoute] = (0, import_react30.useState)(startRoute);
