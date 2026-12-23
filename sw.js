@@ -1,5 +1,5 @@
 // Dressly service worker: the whole site is one page, so one cached copy is the whole app.
-const CACHE = 'dressly-v88';
+const CACHE = 'dressly-v89';
 const SHELL = './index.html';
 const CORE = ['./manifest.webmanifest', './offline.html', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
@@ -27,15 +27,23 @@ self.addEventListener('fetch', (event) => {
 
     if (request.mode === 'navigate') {
         // Fresh page when there is a connection, the last good copy when there is not.
-        event.respondWith(
-            fetch(request)
-                .then((response) => {
+        // Every page is this one file, so an address the host does not know is answered
+        // with the site instead of the host's error page.
+        event.respondWith((async () => {
+            try {
+                const response = await fetch(request);
+                if (response && response.ok) {
                     const copy = response.clone();
                     caches.open(CACHE).then((cache) => cache.put(SHELL, copy)).catch(() => undefined);
                     return response;
-                })
-                .catch(() => caches.match(SHELL).then((hit) => hit || caches.match('./offline.html')))
-        );
+                }
+                const shell = await caches.match(SHELL);
+                return shell || response;
+            } catch (error) {
+                const shell = await caches.match(SHELL);
+                return shell || caches.match('./offline.html');
+            }
+        })());
         return;
     }
 
