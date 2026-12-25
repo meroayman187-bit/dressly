@@ -1,5 +1,5 @@
 // Dressly service worker: the whole site is one page, so one cached copy is the whole app.
-const CACHE = 'dressly-v117';
+const CACHE = 'dressly-v118';
 const SHELL = './index.html';
 const CORE = ['./manifest.webmanifest', './offline.html', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
