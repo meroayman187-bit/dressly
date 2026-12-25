@@ -11,6 +11,9 @@
 <meta name="apple-mobile-web-app-title" content="Dressly">
 <link rel="apple-touch-icon" href="/dressly/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/dressly/favicon-32.png">
+<script>
+(function(){try{var t=localStorage.getItem("dressly.theme");if(t==="dark"||t==="light"){document.documentElement.dataset.theme=t;var m=document.querySelector("meta[name=theme-color]");if(m&&t==="dark")m.setAttribute("content","#241a1e");}}catch(e){}})();
+</script>
 <title>Dressly · دريسلي</title>
 <meta name="description" content="Dressly: one place for bridal and evening dress ateliers across Egypt, in Arabic and English. A school project prototype with example dresses and ateliers.">
 <style>
@@ -762,28 +765,28 @@ body {
 }
 @font-face {
   font-family: GT America;
-  src: url("/dressly/fonts/2L3TNOC4.woff2?lease=eyJmIjoiZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMCIsInIiOiJmaWxlcmV2aXNpb24tMDFNQU5BMEJLWE1ERTZUUDBGRkRTTU5SN1QiLCJvIjoidXNlci0wMU1BQVdBMjlRNTM2R0tKVEpWTjZBNlJWSiIsInUiOiJ1c2VyLTAxTUFBV0EyOVE1MzZHS0pUSlZONkE2UlZKIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNQUFXQTI5UTUzNkdLSlRKVk42QTZSVkovaG9zdGVkLWZpbGUvZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMC9lMGM1YzJiNWY2YjQ2ZDAzNGM0YTU1OGU4MDUwY2NmOTRmNWM1OTNjOTM4YTlhNmM4MWViNDY5MzdiOTg3MGM5IiwiaSI6MTc5ODE1OTAwNiwiZSI6MTc5ODE1OTA2Nn0.UHmxxAqiiqWp8dO1h2He9HkFVkIAEPmRPlt4ZOsoYt4") format("woff2");
+  src: url("/dressly/fonts/2L3TNOC4.woff2?lease=eyJmIjoiZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMCIsInIiOiJmaWxlcmV2aXNpb24tMDFNQVFGRU1RV0NENFJQNkdHV1NRWVBaU1oiLCJvIjoidXNlci0wMU1BQVdBMjlRNTM2R0tKVEpWTjZBNlJWSiIsInUiOiJ1c2VyLTAxTUFBV0EyOVE1MzZHS0pUSlZONkE2UlZKIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNQUFXQTI5UTUzNkdLSlRKVk42QTZSVkovaG9zdGVkLWZpbGUvZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMC8xM2JiODFjYWY1Mzc5NjNhYjgwNTI4M2Q5YTI2MTYzNDRiYzRmMzJkZWYwZjczMTM2Y2RlMzc1MzNhMGFiMGYzIiwiaSI6MTc5ODIzMTkyNCwiZSI6MTc5ODIzMTk4NH0.5c1G8D-E3kGw8oTPVugOKTC9oorOEn-DBmAXLwGE8wQ") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: GT America;
-  src: url("/dressly/fonts/GWBPHQBQ.woff2?lease=eyJmIjoiZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMCIsInIiOiJmaWxlcmV2aXNpb24tMDFNQU5BMEJLWE1ERTZUUDBGRkRTTU5SN1QiLCJvIjoidXNlci0wMU1BQVdBMjlRNTM2R0tKVEpWTjZBNlJWSiIsInUiOiJ1c2VyLTAxTUFBV0EyOVE1MzZHS0pUSlZONkE2UlZKIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNQUFXQTI5UTUzNkdLSlRKVk42QTZSVkovaG9zdGVkLWZpbGUvZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMC9lMGM1YzJiNWY2YjQ2ZDAzNGM0YTU1OGU4MDUwY2NmOTRmNWM1OTNjOTM4YTlhNmM4MWViNDY5MzdiOTg3MGM5IiwiaSI6MTc5ODE1OTAwNiwiZSI6MTc5ODE1OTA2Nn0.UHmxxAqiiqWp8dO1h2He9HkFVkIAEPmRPlt4ZOsoYt4") format("woff2");
+  src: url("/dressly/fonts/GWBPHQBQ.woff2?lease=eyJmIjoiZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMCIsInIiOiJmaWxlcmV2aXNpb24tMDFNQVFGRU1RV0NENFJQNkdHV1NRWVBaU1oiLCJvIjoidXNlci0wMU1BQVdBMjlRNTM2R0tKVEpWTjZBNlJWSiIsInUiOiJ1c2VyLTAxTUFBV0EyOVE1MzZHS0pUSlZONkE2UlZKIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNQUFXQTI5UTUzNkdLSlRKVk42QTZSVkovaG9zdGVkLWZpbGUvZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMC8xM2JiODFjYWY1Mzc5NjNhYjgwNTI4M2Q5YTI2MTYzNDRiYzRmMzJkZWYwZjczMTM2Y2RlMzc1MzNhMGFiMGYzIiwiaSI6MTc5ODIzMTkyNCwiZSI6MTc5ODIzMTk4NH0.5c1G8D-E3kGw8oTPVugOKTC9oorOEn-DBmAXLwGE8wQ") format("woff2");
   font-weight: 500;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: GT America;
-  src: url("/dressly/fonts/6HBTCF3E.woff2?lease=eyJmIjoiZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMCIsInIiOiJmaWxlcmV2aXNpb24tMDFNQU5BMEJLWE1ERTZUUDBGRkRTTU5SN1QiLCJvIjoidXNlci0wMU1BQVdBMjlRNTM2R0tKVEpWTjZBNlJWSiIsInUiOiJ1c2VyLTAxTUFBV0EyOVE1MzZHS0pUSlZONkE2UlZKIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNQUFXQTI5UTUzNkdLSlRKVk42QTZSVkovaG9zdGVkLWZpbGUvZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMC9lMGM1YzJiNWY2YjQ2ZDAzNGM0YTU1OGU4MDUwY2NmOTRmNWM1OTNjOTM4YTlhNmM4MWViNDY5MzdiOTg3MGM5IiwiaSI6MTc5ODE1OTAwNiwiZSI6MTc5ODE1OTA2Nn0.UHmxxAqiiqWp8dO1h2He9HkFVkIAEPmRPlt4ZOsoYt4") format("woff2");
+  src: url("/dressly/fonts/6HBTCF3E.woff2?lease=eyJmIjoiZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMCIsInIiOiJmaWxlcmV2aXNpb24tMDFNQVFGRU1RV0NENFJQNkdHV1NRWVBaU1oiLCJvIjoidXNlci0wMU1BQVdBMjlRNTM2R0tKVEpWTjZBNlJWSiIsInUiOiJ1c2VyLTAxTUFBV0EyOVE1MzZHS0pUSlZONkE2UlZKIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNQUFXQTI5UTUzNkdLSlRKVk42QTZSVkovaG9zdGVkLWZpbGUvZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMC8xM2JiODFjYWY1Mzc5NjNhYjgwNTI4M2Q5YTI2MTYzNDRiYzRmMzJkZWYwZjczMTM2Y2RlMzc1MzNhMGFiMGYzIiwiaSI6MTc5ODIzMTkyNCwiZSI6MTc5ODIzMTk4NH0.5c1G8D-E3kGw8oTPVugOKTC9oorOEn-DBmAXLwGE8wQ") format("woff2");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: Season Mix;
-  src: url("/dressly/fonts/7UAGB34N.woff2?lease=eyJmIjoiZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMCIsInIiOiJmaWxlcmV2aXNpb24tMDFNQU5BMEJLWE1ERTZUUDBGRkRTTU5SN1QiLCJvIjoidXNlci0wMU1BQVdBMjlRNTM2R0tKVEpWTjZBNlJWSiIsInUiOiJ1c2VyLTAxTUFBV0EyOVE1MzZHS0pUSlZONkE2UlZKIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNQUFXQTI5UTUzNkdLSlRKVk42QTZSVkovaG9zdGVkLWZpbGUvZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMC9lMGM1YzJiNWY2YjQ2ZDAzNGM0YTU1OGU4MDUwY2NmOTRmNWM1OTNjOTM4YTlhNmM4MWViNDY5MzdiOTg3MGM5IiwiaSI6MTc5ODE1OTAwNiwiZSI6MTc5ODE1OTA2Nn0.UHmxxAqiiqWp8dO1h2He9HkFVkIAEPmRPlt4ZOsoYt4") format("woff2");
+  src: url("/dressly/fonts/7UAGB34N.woff2?lease=eyJmIjoiZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMCIsInIiOiJmaWxlcmV2aXNpb24tMDFNQVFGRU1RV0NENFJQNkdHV1NRWVBaU1oiLCJvIjoidXNlci0wMU1BQVdBMjlRNTM2R0tKVEpWTjZBNlJWSiIsInUiOiJ1c2VyLTAxTUFBV0EyOVE1MzZHS0pUSlZONkE2UlZKIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNQUFXQTI5UTUzNkdLSlRKVk42QTZSVkovaG9zdGVkLWZpbGUvZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMC8xM2JiODFjYWY1Mzc5NjNhYjgwNTI4M2Q5YTI2MTYzNDRiYzRmMzJkZWYwZjczMTM2Y2RlMzc1MzNhMGFiMGYzIiwiaSI6MTc5ODIzMTkyNCwiZSI6MTc5ODIzMTk4NH0.5c1G8D-E3kGw8oTPVugOKTC9oorOEn-DBmAXLwGE8wQ") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -791,7 +794,7 @@ body {
 }
 @font-face {
   font-family: Season Mix;
-  src: url("/dressly/fonts/ZITNQAWX.woff2?lease=eyJmIjoiZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMCIsInIiOiJmaWxlcmV2aXNpb24tMDFNQU5BMEJLWE1ERTZUUDBGRkRTTU5SN1QiLCJvIjoidXNlci0wMU1BQVdBMjlRNTM2R0tKVEpWTjZBNlJWSiIsInUiOiJ1c2VyLTAxTUFBV0EyOVE1MzZHS0pUSlZONkE2UlZKIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNQUFXQTI5UTUzNkdLSlRKVk42QTZSVkovaG9zdGVkLWZpbGUvZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMC9lMGM1YzJiNWY2YjQ2ZDAzNGM0YTU1OGU4MDUwY2NmOTRmNWM1OTNjOTM4YTlhNmM4MWViNDY5MzdiOTg3MGM5IiwiaSI6MTc5ODE1OTAwNiwiZSI6MTc5ODE1OTA2Nn0.UHmxxAqiiqWp8dO1h2He9HkFVkIAEPmRPlt4ZOsoYt4") format("woff2");
+  src: url("/dressly/fonts/ZITNQAWX.woff2?lease=eyJmIjoiZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMCIsInIiOiJmaWxlcmV2aXNpb24tMDFNQVFGRU1RV0NENFJQNkdHV1NRWVBaU1oiLCJvIjoidXNlci0wMU1BQVdBMjlRNTM2R0tKVEpWTjZBNlJWSiIsInUiOiJ1c2VyLTAxTUFBV0EyOVE1MzZHS0pUSlZONkE2UlZKIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNQUFXQTI5UTUzNkdLSlRKVk42QTZSVkovaG9zdGVkLWZpbGUvZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMC8xM2JiODFjYWY1Mzc5NjNhYjgwNTI4M2Q5YTI2MTYzNDRiYzRmMzJkZWYwZjczMTM2Y2RlMzc1MzNhMGFiMGYzIiwiaSI6MTc5ODIzMTkyNCwiZSI6MTc5ODIzMTk4NH0.5c1G8D-E3kGw8oTPVugOKTC9oorOEn-DBmAXLwGE8wQ") format("woff2");
   font-weight: 500;
   font-style: normal;
   font-display: swap;
@@ -799,28 +802,28 @@ body {
 }
 @font-face {
   font-family: Aime;
-  src: url("/dressly/fonts/RK4X2PXO.woff2?lease=eyJmIjoiZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMCIsInIiOiJmaWxlcmV2aXNpb24tMDFNQU5BMEJLWE1ERTZUUDBGRkRTTU5SN1QiLCJvIjoidXNlci0wMU1BQVdBMjlRNTM2R0tKVEpWTjZBNlJWSiIsInUiOiJ1c2VyLTAxTUFBV0EyOVE1MzZHS0pUSlZONkE2UlZKIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNQUFXQTI5UTUzNkdLSlRKVk42QTZSVkovaG9zdGVkLWZpbGUvZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMC9lMGM1YzJiNWY2YjQ2ZDAzNGM0YTU1OGU4MDUwY2NmOTRmNWM1OTNjOTM4YTlhNmM4MWViNDY5MzdiOTg3MGM5IiwiaSI6MTc5ODE1OTAwNiwiZSI6MTc5ODE1OTA2Nn0.UHmxxAqiiqWp8dO1h2He9HkFVkIAEPmRPlt4ZOsoYt4") format("woff2");
+  src: url("/dressly/fonts/RK4X2PXO.woff2?lease=eyJmIjoiZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMCIsInIiOiJmaWxlcmV2aXNpb24tMDFNQVFGRU1RV0NENFJQNkdHV1NRWVBaU1oiLCJvIjoidXNlci0wMU1BQVdBMjlRNTM2R0tKVEpWTjZBNlJWSiIsInUiOiJ1c2VyLTAxTUFBV0EyOVE1MzZHS0pUSlZONkE2UlZKIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNQUFXQTI5UTUzNkdLSlRKVk42QTZSVkovaG9zdGVkLWZpbGUvZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMC8xM2JiODFjYWY1Mzc5NjNhYjgwNTI4M2Q5YTI2MTYzNDRiYzRmMzJkZWYwZjczMTM2Y2RlMzc1MzNhMGFiMGYzIiwiaSI6MTc5ODIzMTkyNCwiZSI6MTc5ODIzMTk4NH0.5c1G8D-E3kGw8oTPVugOKTC9oorOEn-DBmAXLwGE8wQ") format("woff2");
   font-weight: 300;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: Aime;
-  src: url("/dressly/fonts/E34RMFMI.woff2?lease=eyJmIjoiZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMCIsInIiOiJmaWxlcmV2aXNpb24tMDFNQU5BMEJLWE1ERTZUUDBGRkRTTU5SN1QiLCJvIjoidXNlci0wMU1BQVdBMjlRNTM2R0tKVEpWTjZBNlJWSiIsInUiOiJ1c2VyLTAxTUFBV0EyOVE1MzZHS0pUSlZONkE2UlZKIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNQUFXQTI5UTUzNkdLSlRKVk42QTZSVkovaG9zdGVkLWZpbGUvZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMC9lMGM1YzJiNWY2YjQ2ZDAzNGM0YTU1OGU4MDUwY2NmOTRmNWM1OTNjOTM4YTlhNmM4MWViNDY5MzdiOTg3MGM5IiwiaSI6MTc5ODE1OTAwNiwiZSI6MTc5ODE1OTA2Nn0.UHmxxAqiiqWp8dO1h2He9HkFVkIAEPmRPlt4ZOsoYt4") format("woff2");
+  src: url("/dressly/fonts/E34RMFMI.woff2?lease=eyJmIjoiZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMCIsInIiOiJmaWxlcmV2aXNpb24tMDFNQVFGRU1RV0NENFJQNkdHV1NRWVBaU1oiLCJvIjoidXNlci0wMU1BQVdBMjlRNTM2R0tKVEpWTjZBNlJWSiIsInUiOiJ1c2VyLTAxTUFBV0EyOVE1MzZHS0pUSlZONkE2UlZKIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNQUFXQTI5UTUzNkdLSlRKVk42QTZSVkovaG9zdGVkLWZpbGUvZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMC8xM2JiODFjYWY1Mzc5NjNhYjgwNTI4M2Q5YTI2MTYzNDRiYzRmMzJkZWYwZjczMTM2Y2RlMzc1MzNhMGFiMGYzIiwiaSI6MTc5ODIzMTkyNCwiZSI6MTc5ODIzMTk4NH0.5c1G8D-E3kGw8oTPVugOKTC9oorOEn-DBmAXLwGE8wQ") format("woff2");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: Aime;
-  src: url("/dressly/fonts/DCUCO6EG.woff2?lease=eyJmIjoiZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMCIsInIiOiJmaWxlcmV2aXNpb24tMDFNQU5BMEJLWE1ERTZUUDBGRkRTTU5SN1QiLCJvIjoidXNlci0wMU1BQVdBMjlRNTM2R0tKVEpWTjZBNlJWSiIsInUiOiJ1c2VyLTAxTUFBV0EyOVE1MzZHS0pUSlZONkE2UlZKIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNQUFXQTI5UTUzNkdLSlRKVk42QTZSVkovaG9zdGVkLWZpbGUvZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMC9lMGM1YzJiNWY2YjQ2ZDAzNGM0YTU1OGU4MDUwY2NmOTRmNWM1OTNjOTM4YTlhNmM4MWViNDY5MzdiOTg3MGM5IiwiaSI6MTc5ODE1OTAwNiwiZSI6MTc5ODE1OTA2Nn0.UHmxxAqiiqWp8dO1h2He9HkFVkIAEPmRPlt4ZOsoYt4") format("woff2");
+  src: url("/dressly/fonts/DCUCO6EG.woff2?lease=eyJmIjoiZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMCIsInIiOiJmaWxlcmV2aXNpb24tMDFNQVFGRU1RV0NENFJQNkdHV1NRWVBaU1oiLCJvIjoidXNlci0wMU1BQVdBMjlRNTM2R0tKVEpWTjZBNlJWSiIsInUiOiJ1c2VyLTAxTUFBV0EyOVE1MzZHS0pUSlZONkE2UlZKIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNQUFXQTI5UTUzNkdLSlRKVk42QTZSVkovaG9zdGVkLWZpbGUvZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMC8xM2JiODFjYWY1Mzc5NjNhYjgwNTI4M2Q5YTI2MTYzNDRiYzRmMzJkZWYwZjczMTM2Y2RlMzc1MzNhMGFiMGYzIiwiaSI6MTc5ODIzMTkyNCwiZSI6MTc5ODIzMTk4NH0.5c1G8D-E3kGw8oTPVugOKTC9oorOEn-DBmAXLwGE8wQ") format("woff2");
   font-weight: 800;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: KMR Melange Grotesk;
-  src: url("/dressly/fonts/3UATDOAT.woff2?lease=eyJmIjoiZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMCIsInIiOiJmaWxlcmV2aXNpb24tMDFNQU5BMEJLWE1ERTZUUDBGRkRTTU5SN1QiLCJvIjoidXNlci0wMU1BQVdBMjlRNTM2R0tKVEpWTjZBNlJWSiIsInUiOiJ1c2VyLTAxTUFBV0EyOVE1MzZHS0pUSlZONkE2UlZKIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNQUFXQTI5UTUzNkdLSlRKVk42QTZSVkovaG9zdGVkLWZpbGUvZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMC9lMGM1YzJiNWY2YjQ2ZDAzNGM0YTU1OGU4MDUwY2NmOTRmNWM1OTNjOTM4YTlhNmM4MWViNDY5MzdiOTg3MGM5IiwiaSI6MTc5ODE1OTAwNiwiZSI6MTc5ODE1OTA2Nn0.UHmxxAqiiqWp8dO1h2He9HkFVkIAEPmRPlt4ZOsoYt4") format("woff2");
+  src: url("/dressly/fonts/3UATDOAT.woff2?lease=eyJmIjoiZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMCIsInIiOiJmaWxlcmV2aXNpb24tMDFNQVFGRU1RV0NENFJQNkdHV1NRWVBaU1oiLCJvIjoidXNlci0wMU1BQVdBMjlRNTM2R0tKVEpWTjZBNlJWSiIsInUiOiJ1c2VyLTAxTUFBV0EyOVE1MzZHS0pUSlZONkE2UlZKIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNQUFXQTI5UTUzNkdLSlRKVk42QTZSVkovaG9zdGVkLWZpbGUvZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMC8xM2JiODFjYWY1Mzc5NjNhYjgwNTI4M2Q5YTI2MTYzNDRiYzRmMzJkZWYwZjczMTM2Y2RlMzc1MzNhMGFiMGYzIiwiaSI6MTc5ODIzMTkyNCwiZSI6MTc5ODIzMTk4NH0.5c1G8D-E3kGw8oTPVugOKTC9oorOEn-DBmAXLwGE8wQ") format("woff2");
   font-weight: 350;
   font-style: normal;
   font-display: swap;
@@ -828,7 +831,7 @@ body {
 }
 @font-face {
   font-family: KMR Melange Grotesk;
-  src: url("/dressly/fonts/EDUFJISK.woff2?lease=eyJmIjoiZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMCIsInIiOiJmaWxlcmV2aXNpb24tMDFNQU5BMEJLWE1ERTZUUDBGRkRTTU5SN1QiLCJvIjoidXNlci0wMU1BQVdBMjlRNTM2R0tKVEpWTjZBNlJWSiIsInUiOiJ1c2VyLTAxTUFBV0EyOVE1MzZHS0pUSlZONkE2UlZKIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNQUFXQTI5UTUzNkdLSlRKVk42QTZSVkovaG9zdGVkLWZpbGUvZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMC9lMGM1YzJiNWY2YjQ2ZDAzNGM0YTU1OGU4MDUwY2NmOTRmNWM1OTNjOTM4YTlhNmM4MWViNDY5MzdiOTg3MGM5IiwiaSI6MTc5ODE1OTAwNiwiZSI6MTc5ODE1OTA2Nn0.UHmxxAqiiqWp8dO1h2He9HkFVkIAEPmRPlt4ZOsoYt4") format("woff2");
+  src: url("/dressly/fonts/EDUFJISK.woff2?lease=eyJmIjoiZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMCIsInIiOiJmaWxlcmV2aXNpb24tMDFNQVFGRU1RV0NENFJQNkdHV1NRWVBaU1oiLCJvIjoidXNlci0wMU1BQVdBMjlRNTM2R0tKVEpWTjZBNlJWSiIsInUiOiJ1c2VyLTAxTUFBV0EyOVE1MzZHS0pUSlZONkE2UlZKIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNQUFXQTI5UTUzNkdLSlRKVk42QTZSVkovaG9zdGVkLWZpbGUvZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMC8xM2JiODFjYWY1Mzc5NjNhYjgwNTI4M2Q5YTI2MTYzNDRiYzRmMzJkZWYwZjczMTM2Y2RlMzc1MzNhMGFiMGYzIiwiaSI6MTc5ODIzMTkyNCwiZSI6MTc5ODIzMTk4NH0.5c1G8D-E3kGw8oTPVugOKTC9oorOEn-DBmAXLwGE8wQ") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -836,7 +839,7 @@ body {
 }
 @font-face {
   font-family: KMR Melange Grotesk;
-  src: url("/dressly/fonts/ESVYJHOG.woff2?lease=eyJmIjoiZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMCIsInIiOiJmaWxlcmV2aXNpb24tMDFNQU5BMEJLWE1ERTZUUDBGRkRTTU5SN1QiLCJvIjoidXNlci0wMU1BQVdBMjlRNTM2R0tKVEpWTjZBNlJWSiIsInUiOiJ1c2VyLTAxTUFBV0EyOVE1MzZHS0pUSlZONkE2UlZKIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNQUFXQTI5UTUzNkdLSlRKVk42QTZSVkovaG9zdGVkLWZpbGUvZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMC9lMGM1YzJiNWY2YjQ2ZDAzNGM0YTU1OGU4MDUwY2NmOTRmNWM1OTNjOTM4YTlhNmM4MWViNDY5MzdiOTg3MGM5IiwiaSI6MTc5ODE1OTAwNiwiZSI6MTc5ODE1OTA2Nn0.UHmxxAqiiqWp8dO1h2He9HkFVkIAEPmRPlt4ZOsoYt4") format("woff2");
+  src: url("/dressly/fonts/ESVYJHOG.woff2?lease=eyJmIjoiZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMCIsInIiOiJmaWxlcmV2aXNpb24tMDFNQVFGRU1RV0NENFJQNkdHV1NRWVBaU1oiLCJvIjoidXNlci0wMU1BQVdBMjlRNTM2R0tKVEpWTjZBNlJWSiIsInUiOiJ1c2VyLTAxTUFBV0EyOVE1MzZHS0pUSlZONkE2UlZKIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNQUFXQTI5UTUzNkdLSlRKVk42QTZSVkovaG9zdGVkLWZpbGUvZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMC8xM2JiODFjYWY1Mzc5NjNhYjgwNTI4M2Q5YTI2MTYzNDRiYzRmMzJkZWYwZjczMTM2Y2RlMzc1MzNhMGFiMGYzIiwiaSI6MTc5ODIzMTkyNCwiZSI6MTc5ODIzMTk4NH0.5c1G8D-E3kGw8oTPVugOKTC9oorOEn-DBmAXLwGE8wQ") format("woff2");
   font-weight: 500;
   font-style: normal;
   font-display: swap;
@@ -844,7 +847,7 @@ body {
 }
 @font-face {
   font-family: KMR Melange Grotesk;
-  src: url("/dressly/fonts/5FBZIF6O.woff2?lease=eyJmIjoiZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMCIsInIiOiJmaWxlcmV2aXNpb24tMDFNQU5BMEJLWE1ERTZUUDBGRkRTTU5SN1QiLCJvIjoidXNlci0wMU1BQVdBMjlRNTM2R0tKVEpWTjZBNlJWSiIsInUiOiJ1c2VyLTAxTUFBV0EyOVE1MzZHS0pUSlZONkE2UlZKIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNQUFXQTI5UTUzNkdLSlRKVk42QTZSVkovaG9zdGVkLWZpbGUvZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMC9lMGM1YzJiNWY2YjQ2ZDAzNGM0YTU1OGU4MDUwY2NmOTRmNWM1OTNjOTM4YTlhNmM4MWViNDY5MzdiOTg3MGM5IiwiaSI6MTc5ODE1OTAwNiwiZSI6MTc5ODE1OTA2Nn0.UHmxxAqiiqWp8dO1h2He9HkFVkIAEPmRPlt4ZOsoYt4") format("woff2");
+  src: url("/dressly/fonts/5FBZIF6O.woff2?lease=eyJmIjoiZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMCIsInIiOiJmaWxlcmV2aXNpb24tMDFNQVFGRU1RV0NENFJQNkdHV1NRWVBaU1oiLCJvIjoidXNlci0wMU1BQVdBMjlRNTM2R0tKVEpWTjZBNlJWSiIsInUiOiJ1c2VyLTAxTUFBV0EyOVE1MzZHS0pUSlZONkE2UlZKIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNQUFXQTI5UTUzNkdLSlRKVk42QTZSVkovaG9zdGVkLWZpbGUvZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMC8xM2JiODFjYWY1Mzc5NjNhYjgwNTI4M2Q5YTI2MTYzNDRiYzRmMzJkZWYwZjczMTM2Y2RlMzc1MzNhMGFiMGYzIiwiaSI6MTc5ODIzMTkyNCwiZSI6MTc5ODIzMTk4NH0.5c1G8D-E3kGw8oTPVugOKTC9oorOEn-DBmAXLwGE8wQ") format("woff2");
   font-weight: 600;
   font-style: normal;
   font-display: swap;
@@ -1082,7 +1085,7 @@ body {
 }
 @font-face {
   font-family: Aime;
-  src: url("/dressly/fonts/KZYIEKM3.woff2?lease=eyJmIjoiZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMCIsInIiOiJmaWxlcmV2aXNpb24tMDFNQU5BMEJLWE1ERTZUUDBGRkRTTU5SN1QiLCJvIjoidXNlci0wMU1BQVdBMjlRNTM2R0tKVEpWTjZBNlJWSiIsInUiOiJ1c2VyLTAxTUFBV0EyOVE1MzZHS0pUSlZONkE2UlZKIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNQUFXQTI5UTUzNkdLSlRKVk42QTZSVkovaG9zdGVkLWZpbGUvZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMC9lMGM1YzJiNWY2YjQ2ZDAzNGM0YTU1OGU4MDUwY2NmOTRmNWM1OTNjOTM4YTlhNmM4MWViNDY5MzdiOTg3MGM5IiwiaSI6MTc5ODE1OTAwNiwiZSI6MTc5ODE1OTA2Nn0.UHmxxAqiiqWp8dO1h2He9HkFVkIAEPmRPlt4ZOsoYt4") format("woff2");
+  src: url("/dressly/fonts/KZYIEKM3.woff2?lease=eyJmIjoiZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMCIsInIiOiJmaWxlcmV2aXNpb24tMDFNQVFGRU1RV0NENFJQNkdHV1NRWVBaU1oiLCJvIjoidXNlci0wMU1BQVdBMjlRNTM2R0tKVEpWTjZBNlJWSiIsInUiOiJ1c2VyLTAxTUFBV0EyOVE1MzZHS0pUSlZONkE2UlZKIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNQUFXQTI5UTUzNkdLSlRKVk42QTZSVkovaG9zdGVkLWZpbGUvZmlsZS0wMU1BQVdXRkZRMU1QWUZTNVo2Qkc2NEdUMC8xM2JiODFjYWY1Mzc5NjNhYjgwNTI4M2Q5YTI2MTYzNDRiYzRmMzJkZWYwZjczMTM2Y2RlMzc1MzNhMGFiMGYzIiwiaSI6MTc5ODIzMTkyNCwiZSI6MTc5ODIzMTk4NH0.5c1G8D-E3kGw8oTPVugOKTC9oorOEn-DBmAXLwGE8wQ") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -5049,7 +5052,7 @@ body {
 }
 .file-closing {
   color: var(--dr-grey);
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.8;
 }
 .file-callout {
@@ -5057,7 +5060,7 @@ body {
 }
 .file-control-label {
   color: var(--dr-grey);
-  font-size: 12px;
+  font-size: 14px;
 }
 .file-field {
   border-radius: 10px;
@@ -5086,7 +5089,7 @@ body {
 }
 .dr-wordmark {
   font-family: var(--dr-serif);
-  font-size: 30px;
+  font-size: 32.5px;
   letter-spacing: 0.12em;
   line-height: 1;
   color: var(--dr-rose-deep);
@@ -5100,7 +5103,7 @@ body {
 }
 .dr-nav a,
 .dr-nav-btn {
-  font-size: 15.5px;
+  font-size: 17.5px;
   font-weight: 500;
   color: var(--dr-ink);
   text-decoration: none;
@@ -5149,7 +5152,7 @@ body {
   border-radius: 999px;
   background: var(--dr-rose);
   color: #fff;
-  font-size: 9.5px;
+  font-size: 11.5px;
   font-weight: 600;
   line-height: 15px;
   text-align: center;
@@ -5162,14 +5165,14 @@ body {
   border-radius: 999px;
   padding: 4px 7px;
   margin-inline-start: 8px;
-  font-size: 13.5px;
+  font-size: 15.5px;
   color: var(--dr-line);
 }
 .dr-lang button {
   border: 0;
   background: transparent;
   font-family: inherit;
-  font-size: 13.5px;
+  font-size: 15.5px;
   color: var(--dr-grey);
   padding: 4px 6px;
   border-radius: 999px;
@@ -5186,7 +5189,7 @@ body {
   border-radius: 10px;
   background: var(--dr-cream);
   color: var(--dr-grey);
-  font-size: 11.5px;
+  font-size: 14px;
   line-height: 1.7;
 }
 .dr-hero {
@@ -5222,7 +5225,7 @@ body {
   margin: 0;
   font-family: var(--dr-serif);
   font-weight: 400;
-  font-size: clamp(38px, 9vw, 66px);
+  font-size: clamp(41px, 9.6vw, 70px);
   letter-spacing: 0.14em;
   line-height: 1;
   color: #fffaf9;
@@ -5230,7 +5233,7 @@ body {
 .dr-hero-tagline {
   margin: 2px 0 0;
   font-family: var(--dr-serif);
-  font-size: clamp(19px, 3.9vw, 27px);
+  font-size: clamp(20.5px, 4.2vw, 28.6px);
   line-height: 1.5;
   color: #fdf2f1;
 }
@@ -5239,7 +5242,7 @@ body {
   align-items: center;
   gap: 10px;
   margin: 0 0 8px;
-  font-size: 12.5px;
+  font-size: 14.5px;
   letter-spacing: 0.08em;
   color: #f6dfe2;
 }
@@ -5252,7 +5255,7 @@ body {
 }
 .dr-hero-note {
   margin: 6px 0 0;
-  font-size: 12.5px;
+  font-size: 14.5px;
   color: #f2dcdf;
 }
 .dr-hero-photo {
@@ -5275,7 +5278,7 @@ body {
   border-radius: 12px;
   border: 1px solid transparent;
   font-family: inherit;
-  font-size: 16px;
+  font-size: 17.5px;
   font-weight: 700;
   letter-spacing: 0.01em;
   cursor: pointer;
@@ -5319,7 +5322,7 @@ body {
 .dr-btn.is-on-dark {
   min-height: 56px;
   padding: 0 38px;
-  font-size: 16px;
+  font-size: 17.5px;
   background: #fffaf9;
   color: var(--dr-rose-deep);
   box-shadow: 0 3px 0 0 rgb(60 20 28 / 0.18), 0 18px 30px -16px rgb(60 20 28 / 0.6);
@@ -5361,7 +5364,7 @@ body {
   height: 8.6%;
   min-height: 0;
   padding: 0 8px;
-  font-size: clamp(10px, 1.18vw, 17px);
+  font-size: clamp(10.8px, 1.3vw, 18px);
   border-radius: 999px;
 }
 .dr-hero-mobile {
@@ -5370,7 +5373,7 @@ body {
 .dr-hero-ar {
   margin: 14px 0 0;
   text-align: center;
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.9;
   color: var(--dr-ink);
 }
@@ -5387,7 +5390,7 @@ body {
     text-align: center;
   }
   .dr-hero-mobile .dr-hero-tagline {
-    font-size: 21px;
+    font-size: 23px;
     color: var(--dr-ink);
   }
   .dr-hero-mobile .dr-hero-sub {
@@ -5419,12 +5422,12 @@ body {
   text-align: start;
 }
 .dr-filters-title {
-  font-size: 13.5px;
+  font-size: 15.5px;
   font-weight: 600;
   color: var(--dr-ink);
 }
 .dr-filters-count {
-  font-size: 11.5px;
+  font-size: 14px;
   color: var(--dr-grey);
   margin-inline-start: auto;
 }
@@ -5451,7 +5454,7 @@ body {
   border-radius: 999px;
   border-color: var(--dr-line);
   color: var(--dr-ink);
-  font-size: 13px;
+  font-size: 15px;
 }
 .file-choice-row .file-button[aria-pressed=true] {
   background: var(--dr-rose-soft);
@@ -5480,23 +5483,23 @@ body {
   margin: 0;
   font-family: var(--dr-serif);
   font-weight: 400;
-  font-size: 24px;
+  font-size: 26px;
   line-height: 1.4;
   color: var(--dr-ink);
 }
 .dr-section-head span {
-  font-size: 12px;
+  font-size: 14px;
   color: var(--dr-grey);
 }
 .dr-eyebrow {
   margin: 0 0 4px;
-  font-size: 11.5px;
+  font-size: 14px;
   letter-spacing: 0.04em;
   color: var(--dr-rose-deep);
 }
 .dr-body-text {
   margin: 8px 0 0;
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.85;
   color: var(--dr-ink);
 }
@@ -5540,7 +5543,7 @@ body {
   border-radius: 999px;
   background: rgb(255 253 251 / 0.92);
   color: var(--dr-ink);
-  font-size: 10.5px;
+  font-size: 13px;
   font-weight: 600;
   line-height: 18px;
 }
@@ -5571,7 +5574,7 @@ body {
   border-radius: 999px;
   background: rgb(255 253 251 / 0.93);
   color: var(--dr-grey);
-  font-size: 10.5px;
+  font-size: 13px;
   font-weight: 600;
   line-height: 18px;
 }
@@ -5592,13 +5595,13 @@ body {
 }
 .dr-card-atelier {
   margin: 0;
-  font-size: 11px;
+  font-size: 13.5px;
   line-height: 1.6;
   color: var(--dr-grey);
 }
 .dr-card-name {
   margin: 0;
-  font-size: 13.5px;
+  font-size: 15.5px;
   font-weight: 600;
   line-height: 1.5;
   color: var(--dr-ink);
@@ -5609,7 +5612,7 @@ a.dr-card-name:hover {
 }
 .dr-card-price {
   margin: 2px 0 0;
-  font-size: 13.5px;
+  font-size: 15.5px;
   font-weight: 600;
   line-height: 1.5;
   color: var(--dr-rose-deep);
@@ -5620,7 +5623,7 @@ a.dr-card-name:hover {
 }
 .dr-card-meta {
   margin: 0;
-  font-size: 11.5px;
+  font-size: 14px;
   line-height: 1.7;
   color: var(--dr-grey);
 }
@@ -5630,7 +5633,7 @@ a.dr-card-name:hover {
   border: 0;
   background: none;
   font-family: inherit;
-  font-size: 12.5px;
+  font-size: 14.5px;
   color: var(--dr-rose-deep);
   cursor: pointer;
 }
@@ -5666,14 +5669,14 @@ a.dr-card-name:hover {
 }
 .dr-detail-atelier {
   margin: 0;
-  font-size: 12px;
+  font-size: 14px;
   color: var(--dr-grey);
 }
 .dr-detail-name {
   margin: 0;
   font-family: var(--dr-serif);
   font-weight: 400;
-  font-size: 26px;
+  font-size: 28.5px;
   line-height: 1.4;
   color: var(--dr-ink);
 }
@@ -5685,7 +5688,7 @@ a.dr-card-name:hover {
   margin: 2px 0 6px;
 }
 .dr-price-line .dr-card-price {
-  font-size: 19px;
+  font-size: 21px;
   margin: 0;
 }
 .dr-price-line .dr-tag {
@@ -5709,11 +5712,11 @@ a.dr-card-name:hover {
   gap: 2px;
 }
 .dr-facts span {
-  font-size: 11px;
+  font-size: 13.5px;
   color: var(--dr-grey);
 }
 .dr-facts strong {
-  font-size: 13.5px;
+  font-size: 15.5px;
   font-weight: 600;
   color: var(--dr-ink);
 }
@@ -5750,7 +5753,7 @@ a.dr-card-name:hover {
   display: flex;
   gap: 12px;
   align-items: flex-start;
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.8;
 }
 .dr-step-n {
@@ -5760,7 +5763,7 @@ a.dr-card-name:hover {
   border-radius: 50%;
   background: var(--dr-rose-soft);
   color: var(--dr-rose-deep);
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 600;
   display: inline-flex;
   align-items: center;
@@ -5784,17 +5787,17 @@ a.dr-card-name:hover {
   gap: 6px;
 }
 .dr-field-label {
-  font-size: 12px;
+  font-size: 14px;
   color: var(--dr-grey);
 }
 .dr-file {
-  font-size: 12.5px;
+  font-size: 14.5px;
   color: var(--dr-ink);
   max-width: 100%;
 }
 .dr-field-hint {
   margin: 0;
-  font-size: 11.5px;
+  font-size: 14px;
   line-height: 1.7;
   color: var(--dr-grey);
 }
@@ -5829,7 +5832,7 @@ a.dr-card-name:hover {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 10px;
+  font-size: 12px;
   color: var(--dr-grey);
   text-align: center;
   padding: 6px;
@@ -5854,7 +5857,7 @@ a.dr-card-name:hover {
   border: 1px solid var(--dr-line);
   background: transparent;
   font-family: inherit;
-  font-size: 12.5px;
+  font-size: 14.5px;
   color: var(--dr-ink);
   cursor: pointer;
 }
@@ -5966,13 +5969,13 @@ a.dr-card-name:hover {
   margin: 0;
   font-family: var(--dr-serif);
   font-weight: 400;
-  font-size: 30px;
+  font-size: 32.5px;
   line-height: 1.35;
   color: var(--dr-ink);
 }
 .dr-page-intro {
   margin: 8px 0 0;
-  font-size: 13.5px;
+  font-size: 15.5px;
   line-height: 1.85;
   color: var(--dr-grey);
   max-width: 60ch;
@@ -5986,7 +5989,7 @@ a.dr-card-name:hover {
 }
 .dr-prose p {
   margin: 0;
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.95;
   color: var(--dr-ink);
 }
@@ -6021,11 +6024,11 @@ a.dr-card-name:hover {
 }
 .dr-category-title {
   font-family: var(--dr-serif);
-  font-size: 20px;
+  font-size: 22px;
   color: var(--dr-rose-deep);
 }
 .dr-category-count {
-  font-size: 12px;
+  font-size: 14px;
   color: var(--dr-grey);
 }
 .dr-atelier-list {
@@ -6043,12 +6046,12 @@ a.dr-card-name:hover {
   margin: 0;
   font-family: var(--dr-serif);
   font-weight: 400;
-  font-size: 20px;
+  font-size: 22px;
   color: var(--dr-ink);
 }
 .dr-atelier-card-head p {
   margin: 2px 0 0;
-  font-size: 12px;
+  font-size: 14px;
   color: var(--dr-grey);
 }
 .dr-atelier-thumbs {
@@ -6080,7 +6083,7 @@ a.dr-card-name:hover {
   gap: 12px;
 }
 .dr-atelier-card-foot span {
-  font-size: 12px;
+  font-size: 14px;
   color: var(--dr-grey);
 }
 @media (min-width: 768px) {
@@ -6091,7 +6094,7 @@ a.dr-card-name:hover {
     grid-template-columns: 1fr 1fr;
   }
   .dr-page-title {
-    font-size: 34px;
+    font-size: 36.5px;
   }
 }
 .dr-field-block {
@@ -6106,7 +6109,7 @@ a.dr-card-name:hover {
   border-radius: 10px;
   padding: 12px 14px;
   font-family: inherit;
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.7;
   color: var(--dr-ink);
   background: var(--dr-white);
@@ -6129,7 +6132,7 @@ a.dr-card-name:hover {
     height: 25px;
   }
   .dr-wordmark {
-    font-size: 19px;
+    font-size: 21px;
     letter-spacing: 0.13em;
   }
   .dr-actions {
@@ -6145,14 +6148,14 @@ a.dr-card-name:hover {
   }
   .dr-lang button {
     padding: 4px 6px;
-    font-size: 11px;
+    font-size: 13.5px;
   }
   .dr-nav {
     gap: 15px;
   }
   .dr-nav a,
   .dr-nav-btn {
-    font-size: 12.5px;
+    font-size: 14.5px;
   }
 }
 .dr-form-section .dr-form {
@@ -6183,7 +6186,7 @@ a.dr-card-name:hover {
 }
 @media (min-width: 768px) {
   .dr-wordmark {
-    font-size: 34px;
+    font-size: 36.5px;
     letter-spacing: 0.12em;
   }
   .dr-brand-mark {
@@ -6240,7 +6243,7 @@ a.dr-card-name:hover {
     row-gap: 8px;
   }
   .dr-wordmark {
-    font-size: 26px;
+    font-size: 28.5px;
   }
   .dr-brand-mark {
     width: 26px;
@@ -6259,7 +6262,7 @@ a.dr-card-name:hover {
   }
   .dr-nav a,
   .dr-nav-btn {
-    font-size: 14.5px;
+    font-size: 16.5px;
   }
 }
 .dr-wordmark {
@@ -6307,7 +6310,7 @@ a.dr-card-name:hover {
 }
 .dr-intro-kicker {
   margin: 0;
-  font-size: 12px;
+  font-size: 14px;
   letter-spacing: 0.34em;
   text-transform: uppercase;
   color: var(--dr-rose-deep);
@@ -6316,7 +6319,7 @@ a.dr-card-name:hover {
   margin: 0;
   font-family: var(--dr-serif);
   font-weight: 400;
-  font-size: clamp(38px, 10vw, 72px);
+  font-size: clamp(41px, 10.7vw, 76.3px);
   letter-spacing: 0.16em;
   line-height: 1.06;
   color: var(--dr-rose-deep);
@@ -6334,7 +6337,7 @@ a.dr-card-name:hover {
 }
 .dr-intro-line {
   margin: 0;
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.95;
   color: var(--dr-ink);
 }
@@ -6345,7 +6348,7 @@ a.dr-card-name:hover {
 }
 .dr-intro-hint {
   margin: 0;
-  font-size: 11.5px;
+  font-size: 14px;
   letter-spacing: 0.04em;
   color: var(--dr-grey);
 }
@@ -6399,7 +6402,7 @@ a.dr-card-name:hover {
 }
 .dr-moments-kicker {
   margin: 0;
-  font-size: 11.5px;
+  font-size: 14px;
   letter-spacing: 0.26em;
   text-transform: uppercase;
   color: var(--dr-rose-deep);
@@ -6408,14 +6411,14 @@ a.dr-card-name:hover {
   margin: 0;
   font-family: var(--dr-serif);
   font-weight: 400;
-  font-size: clamp(26px, 3.2vw, 38px);
+  font-size: clamp(28.1px, 3.4vw, 40.3px);
   line-height: 1.32;
   color: var(--dr-ink);
 }
 .dr-moments-body {
   margin: 0;
   max-width: 540px;
-  font-size: 13.5px;
+  font-size: 15.5px;
   line-height: 1.95;
   color: var(--dr-grey);
 }
@@ -6476,7 +6479,7 @@ a.dr-card-name:hover {
   transform: scale(1.05);
 }
 .dr-moment-label {
-  font-size: 12px;
+  font-size: 14px;
   letter-spacing: 0.06em;
   color: var(--dr-rose-deep);
   text-align: center;
@@ -6484,7 +6487,7 @@ a.dr-card-name:hover {
 .dr-moments-note {
   margin: 18px 0 0;
   text-align: center;
-  font-size: 11.5px;
+  font-size: 14px;
   color: var(--dr-grey);
 }
 @keyframes dr-drift {
@@ -6681,7 +6684,7 @@ a.dr-card-name:hover {
   border-radius: 999px;
   border: 0;
   background: rgb(253 246 247 / 0.8);
-  font-size: 10.5px;
+  font-size: 13px;
   line-height: 1.6;
 }
 @keyframes dr-scene-chrome {
@@ -6720,7 +6723,7 @@ a.dr-card-name:hover {
   margin: 0;
   font-family: var(--dr-serif);
   font-weight: 400;
-  font-size: clamp(28px, 3.3vw, 46px);
+  font-size: clamp(30.2px, 3.5vw, 48.8px);
   letter-spacing: 0.2em;
   line-height: 1;
   color: var(--dr-rose-deep);
@@ -6728,13 +6731,13 @@ a.dr-card-name:hover {
 .dr-hero-copy .dr-hero-tagline {
   margin: 0;
   font-family: var(--dr-serif);
-  font-size: clamp(14px, 1.3vw, 19px);
+  font-size: clamp(15.1px, 1.4vw, 20.1px);
   line-height: 1.5;
   color: #5f3d3f;
 }
 .dr-hero-copy .dr-hero-sub {
   margin: 2px 0 4px;
-  font-size: clamp(10px, 0.95vw, 12.5px);
+  font-size: clamp(10.8px, 1vw, 13.2px);
   letter-spacing: 0.16em;
   color: #7b5852;
 }
@@ -6747,7 +6750,7 @@ a.dr-card-name:hover {
   margin-top: 4px;
   padding: 13px 24px;
   min-height: 50px;
-  font-size: clamp(12px, 1vw, 14px);
+  font-size: clamp(13px, 1.1vw, 14.8px);
   letter-spacing: 0.1em;
   box-shadow: 0 16px 28px -18px rgb(138 101 48 / 0.75);
 }
@@ -6792,7 +6795,7 @@ a.dr-card-name:hover {
 }
 [dir=rtl] .dr-hero-wordmark {
   letter-spacing: 0;
-  font-size: clamp(32px, 4.2vw, 58px);
+  font-size: clamp(34.6px, 4.5vw, 61.5px);
 }
 [dir=rtl] .dr-hero-copy .dr-credit.on-image {
   align-self: center;
@@ -6841,7 +6844,7 @@ a.dr-card-name:hover {
 }
 .dr-credit {
   margin: 0;
-  font-size: 10.5px;
+  font-size: 13px;
   letter-spacing: 0.06em;
   color: var(--dr-grey);
   text-align: center;
@@ -6860,12 +6863,12 @@ a.dr-card-name:hover {
 }
 .dr-credit.is-intro {
   margin-top: 16px;
-  font-size: 10.5px;
+  font-size: 13px;
   color: var(--dr-grey);
 }
 .dr-credit.is-about {
   margin-top: 26px;
-  font-size: 12px;
+  font-size: 14px;
   letter-spacing: 0.04em;
   text-align: start;
 }
@@ -6881,7 +6884,7 @@ a.dr-card-name:hover {
 }
 .dr-how-kicker {
   margin: 0;
-  font-size: 11.5px;
+  font-size: 14px;
   letter-spacing: 0.26em;
   text-transform: uppercase;
   color: var(--dr-rose-deep);
@@ -6890,7 +6893,7 @@ a.dr-card-name:hover {
   margin: 0;
   font-family: var(--dr-serif);
   font-weight: 400;
-  font-size: clamp(24px, 2.8vw, 32px);
+  font-size: clamp(25.9px, 3vw, 33.9px);
   line-height: 1.35;
   color: var(--dr-ink);
 }
@@ -6918,7 +6921,7 @@ a.dr-card-name:hover {
 }
 .dr-how-num {
   font-family: var(--dr-serif);
-  font-size: 22px;
+  font-size: 24px;
   line-height: 1;
   color: var(--dr-accent);
   opacity: 0.75;
@@ -6927,12 +6930,12 @@ a.dr-card-name:hover {
   margin: 2px 0 0;
   font-family: var(--dr-serif);
   font-weight: 400;
-  font-size: 19px;
+  font-size: 21px;
   color: var(--dr-ink);
 }
 .dr-how-body {
   margin: 0;
-  font-size: 12.5px;
+  font-size: 14.5px;
   line-height: 1.85;
   color: var(--dr-grey);
 }
@@ -6986,13 +6989,13 @@ a.dr-card-name:hover {
   margin: 0;
   font-family: var(--dr-serif);
   font-weight: 400;
-  font-size: clamp(22px, 2.6vw, 30px);
+  font-size: clamp(23.8px, 2.8vw, 31.8px);
   color: var(--dr-ink);
 }
 .dr-band-body {
   margin: 0;
   max-width: 460px;
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.9;
   color: var(--dr-grey);
 }
@@ -7043,7 +7046,7 @@ a.dr-card-name:hover {
     text-align: center;
   }
   .dr-hero-copy .dr-hero-wordmark {
-    font-size: 34px;
+    font-size: 36.5px;
     letter-spacing: 0.16em;
   }
   [dir=rtl] .dr-hero-copy {
@@ -7052,10 +7055,10 @@ a.dr-card-name:hover {
     width: auto;
   }
   [dir=rtl] .dr-hero-copy .dr-hero-wordmark {
-    font-size: 38px;
+    font-size: 41px;
   }
   .dr-hero-copy .dr-hero-tagline {
-    font-size: 21px;
+    font-size: 23px;
     color: var(--dr-ink);
   }
   .dr-hero-copy .dr-hero-sub {
@@ -7119,7 +7122,7 @@ a.dr-card-name:hover {
   background: var(--dr-cream);
   color: var(--dr-rose-deep);
   font-family: var(--dr-sans);
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 600;
   letter-spacing: 0.03em;
   transition: background 200ms ease, border-color 200ms ease;
@@ -7165,7 +7168,7 @@ a.dr-card-name:hover {
 }
 .dr-menu-title {
   margin: 2px 0 6px;
-  font-size: 10.5px;
+  font-size: 13px;
   letter-spacing: 0.22em;
   text-transform: uppercase;
   color: var(--dr-grey);
@@ -7180,7 +7183,7 @@ a.dr-card-name:hover {
   background: none;
   color: var(--dr-ink);
   font-family: var(--dr-sans);
-  font-size: 14.5px;
+  font-size: 16.5px;
   font-weight: 500;
   cursor: pointer;
   transition:
@@ -7248,7 +7251,7 @@ a.dr-card-name:hover {
 }
 .dr-menu-account {
   margin: 4px 12px 6px;
-  font-size: 11.5px;
+  font-size: 14px;
   line-height: 1.6;
   color: var(--dr-grey);
 }
@@ -7327,7 +7330,7 @@ a.dr-card-name:hover {
   justify-content: space-between;
   gap: 10px;
   margin: 10px 12px 4px;
-  font-size: 12px;
+  font-size: 14px;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--dr-grey);
@@ -7362,7 +7365,7 @@ a.dr-card-name:hover {
   padding: 6px 2px;
   cursor: pointer;
   font-family: var(--dr-sans);
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 500;
   color: var(--dr-rose-deep);
   transition: color 160ms ease, transform 120ms ease;
@@ -7381,7 +7384,7 @@ a.dr-card-name:hover {
   padding: 8px 15px;
   cursor: pointer;
   font-family: var(--dr-sans);
-  font-size: 13.5px;
+  font-size: 15.5px;
   font-weight: 600;
   transition:
     background-color 180ms ease,
@@ -7403,7 +7406,7 @@ a.dr-card-name:hover {
   display: none;
 }
 .dr-account-chip {
-  font-size: 12.5px;
+  font-size: 14.5px;
   color: var(--dr-grey);
 }
 .dr-account {
@@ -7423,7 +7426,7 @@ a.dr-card-name:hover {
 }
 .dr-account-label {
   margin: 0;
-  font-size: 11.5px;
+  font-size: 14px;
   letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--dr-grey);
@@ -7460,20 +7463,20 @@ a.dr-card-name:hover {
 }
 .dr-role-title {
   font-family: var(--dr-serif);
-  font-size: 19px;
+  font-size: 21px;
   color: var(--dr-ink);
 }
 .dr-role.is-on .dr-role-title {
   color: var(--dr-accent);
 }
 .dr-role-note {
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.75;
   color: var(--dr-grey);
 }
 .dr-account-error {
   margin: 0;
-  font-size: 12.5px;
+  font-size: 14.5px;
   color: #a13b3b;
 }
 .dr-account-submit {
@@ -7485,13 +7488,13 @@ a.dr-card-name:hover {
   padding: 4px;
   cursor: pointer;
   font-family: var(--dr-sans);
-  font-size: 13.5px;
+  font-size: 15.5px;
   color: var(--dr-rose-deep);
   text-decoration: underline;
 }
 .dr-account-demo {
   margin: 2px 0 0;
-  font-size: 11.5px;
+  font-size: 14px;
   line-height: 1.7;
   color: var(--dr-grey);
 }
@@ -7629,14 +7632,14 @@ a.dr-card-name:hover {
   background: var(--dr-cream);
   color: var(--dr-ink);
   font-family: var(--dr-sans);
-  font-size: 12.5px;
+  font-size: 14.5px;
 }
 .dr-chip:hover {
   border-color: var(--dr-rose);
   color: var(--dr-rose-deep);
 }
 .dr-chip-x {
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1;
   color: var(--dr-rose-deep);
 }
@@ -7685,7 +7688,7 @@ a.dr-card-name:hover {
   background: var(--dr-white);
   color: var(--dr-rose-deep);
   font-family: var(--dr-sans);
-  font-size: 15px;
+  font-size: 17px;
   font-weight: 700;
   letter-spacing: 0.01em;
   cursor: pointer;
@@ -7707,7 +7710,7 @@ a.dr-card-name:hover {
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  font-size: 15px;
+  font-size: 17px;
   font-weight: 700;
 }
 .dr-back::before {
@@ -7727,7 +7730,7 @@ a.dr-card-name:hover {
   border-radius: 14px;
   background: var(--dr-white);
   color: var(--dr-ink);
-  font-size: 14.5px;
+  font-size: 16.5px;
   line-height: 1.8;
 }
 .dr-tag.is-locked {
@@ -7748,7 +7751,7 @@ a.dr-card-name:hover {
 }
 .dr-lock-note {
   margin: 0 0 12px;
-  font-size: 13.5px;
+  font-size: 15.5px;
   line-height: 1.75;
   color: var(--dr-grey);
 }
@@ -7820,23 +7823,23 @@ a.dr-card-name:hover {
   display: flex;
   justify-content: space-between;
   gap: 10px;
-  font-size: 12.5px;
+  font-size: 14.5px;
   color: var(--dr-grey);
 }
 .dr-gallery-hint {
-  font-size: 12px;
+  font-size: 14px;
   color: var(--dr-grey);
 }
 .dr-menu-subtitle {
   margin: 10px 0 4px;
-  font-size: 11.5px;
+  font-size: 14px;
   letter-spacing: 0.07em;
   text-transform: uppercase;
   color: var(--dr-grey);
 }
 .dr-menu-empty {
   margin: 0 0 6px;
-  font-size: 12.5px;
+  font-size: 14.5px;
   color: var(--dr-grey);
 }
 .dr-menu-item.is-plain {
@@ -7855,7 +7858,7 @@ a.dr-card-name:hover {
   background: var(--dr-white);
   color: var(--dr-rose-deep);
   font-family: var(--dr-sans);
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 600;
   cursor: pointer;
   transition:
@@ -7947,7 +7950,7 @@ a.dr-card-name:hover {
     margin: 2px 18px 0;
     padding: 5px 12px;
     background: rgb(253 246 247 / 0.78);
-    font-size: 9.5px;
+    font-size: 11.5px;
   }
   .dr-home-hero .dr-scene-frame::after {
     content: "";
@@ -7980,16 +7983,16 @@ a.dr-card-name:hover {
     display: none;
   }
   .dr-home-hero .dr-hero-copy .dr-hero-wordmark {
-    font-size: 32px;
+    font-size: 34.5px;
     letter-spacing: 0.15em;
   }
   .dr-home-hero .dr-hero-copy .dr-hero-tagline {
-    font-size: 18px;
+    font-size: 19.5px;
     color: #4a3436;
   }
   .dr-home-hero .dr-hero-copy .dr-hero-sub {
     color: #6a4b45;
-    font-size: 10px;
+    font-size: 12px;
   }
   .dr-home-hero .dr-hero-copy .dr-credit.on-image {
     color: #5c3937;
@@ -8007,53 +8010,53 @@ a.dr-card-name:hover {
   }
 }
 :root {
-  --dr-fs-caption: 12.5px;
-  --dr-fs-small: 14px;
-  --dr-fs-body: 15.5px;
-  --dr-fs-lead: 17px;
-  --dr-fs-h3: 21px;
-  --dr-fs-h2: 26px;
-  --dr-fs-h1: 34px;
+  --dr-fs-caption: 14px;
+  --dr-fs-small: 15.5px;
+  --dr-fs-body: 17px;
+  --dr-fs-lead: 19px;
+  --dr-fs-h3: 23px;
+  --dr-fs-h2: 29px;
+  --dr-fs-h1: 38px;
   --dr-grey: #5f5450;
   --dr-ink: #362c2f;
 }
 .dr-wordmark {
-  font-size: 32px;
+  font-size: 34.5px;
 }
 .dr-nav a,
 .dr-nav-btn {
-  font-size: 17px;
+  font-size: 18.5px;
 }
 .dr-lang button {
-  font-size: 14.5px;
+  font-size: 16.5px;
 }
 .dr-demobar {
-  font-size: 13px;
-}
-.dr-menu-btn {
   font-size: 15px;
 }
+.dr-menu-btn {
+  font-size: 17px;
+}
 .dr-menu-title {
-  font-size: 12.5px;
+  font-size: 14.5px;
 }
 .dr-menu-account {
-  font-size: 13.5px;
-}
-.dr-menu-subtitle {
-  font-size: 13px;
-}
-.dr-menu-item {
   font-size: 15.5px;
 }
+.dr-menu-subtitle {
+  font-size: 15px;
+}
+.dr-menu-item {
+  font-size: 17.5px;
+}
 .dr-menu-empty {
-  font-size: 14px;
+  font-size: 16px;
 }
 .dr-account-chip {
-  font-size: 14px;
+  font-size: 16px;
 }
 .dr-account-link,
 .dr-account-cta {
-  font-size: 15.5px;
+  font-size: 17.5px;
 }
 .dr-page-title {
   font-size: var(--dr-fs-h1);
@@ -8099,7 +8102,7 @@ a.dr-card-name:hover {
   line-height: 1.9;
 }
 .dr-how-num {
-  font-size: 24px;
+  font-size: 26px;
 }
 .dr-steps li {
   font-size: var(--dr-fs-body);
@@ -8112,10 +8115,10 @@ a.dr-card-name:hover {
   line-height: 1.9;
 }
 .dr-card-name {
-  font-size: 16px;
+  font-size: 17.5px;
 }
 .dr-card-price {
-  font-size: 15.5px;
+  font-size: 17.5px;
 }
 .dr-card-atelier {
   font-size: var(--dr-fs-caption);
@@ -8125,7 +8128,7 @@ a.dr-card-name:hover {
   font-size: var(--dr-fs-small);
 }
 .dr-tag {
-  font-size: 12.5px;
+  font-size: 14.5px;
 }
 .dr-results-label,
 .dr-filters-count {
@@ -8137,13 +8140,13 @@ a.dr-card-name:hover {
 .dr-filter-label,
 .dr-field-label,
 .file-control-label {
-  font-size: 13.5px;
+  font-size: 15.5px;
 }
 .dr-field-hint {
-  font-size: 13px;
+  font-size: 15px;
 }
 .dr-chip {
-  font-size: 14px;
+  font-size: 16px;
 }
 .dr-empty-title {
   font-size: var(--dr-fs-h3);
@@ -8156,13 +8159,13 @@ a.dr-card-name:hover {
   font-size: var(--dr-fs-small);
 }
 .dr-detail-name {
-  font-size: 30px;
+  font-size: 32.5px;
 }
 .dr-detail-atelier {
   font-size: var(--dr-fs-small);
 }
 .dr-price-line .dr-card-price {
-  font-size: 22px;
+  font-size: 24px;
 }
 .dr-facts span {
   font-size: var(--dr-fs-caption);
@@ -8180,16 +8183,16 @@ a.dr-card-name:hover {
   font-size: var(--dr-fs-body);
 }
 .dr-btn {
-  font-size: 17px;
+  font-size: 18.5px;
 }
 .file-field input,
 .file-field textarea,
 .file-field select,
 .file-field {
-  font-size: 15.5px;
+  font-size: 17.5px;
 }
 .dr-account-label {
-  font-size: 13px;
+  font-size: 15px;
 }
 .dr-role-title {
   font-size: var(--dr-fs-h3);
@@ -8202,52 +8205,52 @@ a.dr-card-name:hover {
   font-size: var(--dr-fs-small);
 }
 .dr-account-demo {
-  font-size: 13px;
+  font-size: 15px;
 }
 .dr-gate-note {
   font-size: var(--dr-fs-body);
 }
 .file-closing {
-  font-size: 13px;
+  font-size: 15px;
 }
 .dr-credit,
 .dr-credit.is-intro {
-  font-size: 12px;
+  font-size: 14px;
 }
 .dr-credit.is-about {
-  font-size: 13px;
+  font-size: 15px;
 }
 .dr-hero-note {
-  font-size: 13px;
+  font-size: 15px;
 }
 @media (max-width: 767px) {
   .dr-wordmark {
-    font-size: 28px;
+    font-size: 30.5px;
   }
   .dr-nav a,
   .dr-nav-btn {
-    font-size: 16px;
+    font-size: 17.5px;
   }
   .dr-page-title {
-    font-size: 28px;
+    font-size: 30.5px;
   }
   .dr-page-intro {
-    font-size: 16px;
+    font-size: 17.5px;
   }
   .dr-card-name {
-    font-size: 15.5px;
+    font-size: 17.5px;
   }
   .dr-btn {
-    font-size: 16px;
+    font-size: 17.5px;
   }
 }
 @media (max-width: 400px) {
   .dr-wordmark {
-    font-size: 24px;
+    font-size: 26px;
   }
   .dr-nav a,
   .dr-nav-btn {
-    font-size: 15px;
+    font-size: 17px;
   }
 }
 .dr-profile {
@@ -8271,7 +8274,7 @@ a.dr-card-name:hover {
   align-items: center;
   justify-content: center;
   font-family: var(--dr-serif);
-  font-size: 24px;
+  font-size: 26px;
   letter-spacing: 0.06em;
 }
 .dr-profile-name {
@@ -8296,7 +8299,7 @@ a.dr-card-name:hover {
 }
 .dr-profile-section {
   margin: 0;
-  font-size: 13px;
+  font-size: 15px;
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--dr-rose-deep);
@@ -8321,7 +8324,7 @@ a.dr-card-name:hover {
 .dr-profile-save {
   min-height: 50px;
   padding: 0 26px;
-  font-size: 15.5px;
+  font-size: 17.5px;
 }
 .dr-profile-note {
   font-size: var(--dr-fs-small);
@@ -8464,7 +8467,7 @@ a.dr-card-name:hover {
 }
 .dr-service-tile-name {
   font-family: var(--dr-serif);
-  font-size: 18px;
+  font-size: 19.5px;
   color: var(--dr-ink);
 }
 .dr-service-tile-note {
@@ -8473,7 +8476,7 @@ a.dr-card-name:hover {
   line-height: 1.6;
 }
 .dr-service-tile-count {
-  font-size: 12.5px;
+  font-size: 14.5px;
   color: var(--dr-rose-deep);
   font-weight: 600;
 }
@@ -8547,7 +8550,7 @@ a.dr-card-name:hover {
 }
 .dr-facts-title {
   margin: 6px 0 0;
-  font-size: 13px;
+  font-size: 15px;
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--dr-rose-deep);
@@ -8573,13 +8576,13 @@ a.dr-card-name:hover {
   display: flex;
   flex-direction: column;
   gap: 6px;
-  font-size: 13.5px;
+  font-size: 15.5px;
   color: var(--dr-grey);
 }
 .dr-add-field input,
 .dr-add-field select {
   font-family: inherit;
-  font-size: 15.5px;
+  font-size: 17.5px;
   color: var(--dr-ink);
   padding: 12px 14px;
   border-radius: 10px;
@@ -8589,7 +8592,7 @@ a.dr-card-name:hover {
 .dr-add-submit {
   min-height: 50px;
   padding: 0 26px;
-  font-size: 15.5px;
+  font-size: 17.5px;
 }
 @media (max-width: 767px) {
   .dr-service-detail {
@@ -8629,7 +8632,7 @@ a.dr-card-name:hover {
   }
   .dr-nav a,
   .dr-nav-btn {
-    font-size: 15px;
+    font-size: 17px;
     padding: 6px 1px;
     min-height: 36px;
     display: inline-flex;
@@ -8641,10 +8644,10 @@ a.dr-card-name:hover {
     line-height: 1.35;
   }
   .dr-lang button {
-    font-size: 13.5px;
+    font-size: 15.5px;
   }
   .dr-wordmark {
-    font-size: 26px;
+    font-size: 28.5px;
   }
 }
 @media (max-width: 380px) {
@@ -8656,12 +8659,12 @@ a.dr-card-name:hover {
   }
   .dr-nav a,
   .dr-nav-btn {
-    font-size: 14px;
+    font-size: 16px;
     padding: 7px 0;
     min-height: 38px;
   }
   .dr-wordmark {
-    font-size: 23px;
+    font-size: 25px;
   }
 }
 .dr-intro {
@@ -8921,7 +8924,7 @@ button.dr-card-name.is-btn {
   top: 50%;
   transform: translateY(-50%);
   font-family: inherit;
-  font-size: 12.5px;
+  font-size: 14.5px;
   letter-spacing: 0.02em;
   color: var(--dr-rose-deep);
   background: transparent;
@@ -9176,12 +9179,12 @@ button.dr-card-name.is-btn {
 }
 .dr-header .dr-nav a,
 .dr-header .dr-nav .dr-nav-btn {
-  font-size: 14.5px;
+  font-size: 16.5px;
 }
 @media (max-width: 1200px) {
   .dr-header .dr-nav a,
   .dr-header .dr-nav .dr-nav-btn {
-    font-size: 14px;
+    font-size: 16px;
   }
 }
 @media (max-width: 620px) {
@@ -9190,7 +9193,7 @@ button.dr-card-name.is-btn {
   }
   .dr-header .dr-nav a,
   .dr-header .dr-nav .dr-nav-btn {
-    font-size: 13.5px;
+    font-size: 15.5px;
   }
 }
 @media (min-width: 620px) and (max-width: 900px) {
@@ -9207,23 +9210,23 @@ button.dr-card-name.is-btn {
 }
 .dr-card-credit {
   margin: 4px 0 0;
-  font-size: 10.5px;
+  font-size: 13px;
   letter-spacing: 0.04em;
   color: var(--dr-grey);
   opacity: 0.9;
 }
 .dr-detail-credit {
   margin: 8px 0 0;
-  font-size: 11.5px;
+  font-size: 14px;
   letter-spacing: 0.03em;
   color: var(--dr-grey);
 }
 @media (min-width: 768px) {
   .dr-card-credit {
-    font-size: 11px;
+    font-size: 13.5px;
   }
   .dr-detail-credit {
-    font-size: 12px;
+    font-size: 14px;
   }
 }
 .dr-menu-btn {
@@ -9312,7 +9315,7 @@ button.dr-card-name.is-btn {
 .dr-demo-contact {
   grid-column: 1 / -1;
   margin: 6px 0 0;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.6;
   color: var(--dr-grey);
 }
@@ -9349,7 +9352,7 @@ button.dr-card-name.is-btn {
 }
 .dr-atelier-join p {
   margin: 0;
-  font-size: 14px;
+  font-size: 16px;
   color: var(--dr-grey);
   line-height: 1.7;
 }
@@ -9369,7 +9372,7 @@ button.dr-card-name.is-btn {
 }
 .dr-studio-demo-title {
   margin: 0;
-  font-size: 12px;
+  font-size: 14px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--dr-rose-deep);
@@ -9377,7 +9380,7 @@ button.dr-card-name.is-btn {
 }
 .dr-studio-demo-body {
   margin: 0;
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.8;
   color: var(--dr-ink);
 }
@@ -9394,7 +9397,7 @@ button.dr-card-name.is-btn {
   border-radius: 10px;
   padding: 10px 12px;
   font-family: var(--dr-sans);
-  font-size: 14px;
+  font-size: 16px;
   color: var(--dr-ink);
   resize: vertical;
 }
@@ -9412,18 +9415,18 @@ button.dr-card-name.is-btn {
 .dr-studio-shop-name {
   margin: 0 0 4px;
   font-family: var(--dr-serif);
-  font-size: 22px;
+  font-size: 24px;
   color: var(--dr-ink);
 }
 .dr-studio-shop-meta {
   margin: 0 0 6px;
-  font-size: 13px;
+  font-size: 15px;
   color: var(--dr-rose-deep);
   font-weight: 600;
 }
 .dr-studio-shop-about {
   margin: 0;
-  font-size: 13.5px;
+  font-size: 15.5px;
   line-height: 1.8;
   color: var(--dr-grey);
   max-width: 60ch;
@@ -9438,7 +9441,7 @@ button.dr-card-name.is-btn {
 .dr-studio-h2 {
   margin: 0;
   font-family: var(--dr-serif);
-  font-size: 21px;
+  font-size: 23px;
   color: var(--dr-ink);
   display: flex;
   align-items: baseline;
@@ -9446,13 +9449,13 @@ button.dr-card-name.is-btn {
 }
 .dr-studio-count {
   font-family: var(--dr-sans);
-  font-size: 12.5px;
+  font-size: 14.5px;
   color: var(--dr-grey);
   font-weight: 500;
 }
 .dr-studio-status {
   margin: 0;
-  font-size: 13.5px;
+  font-size: 15.5px;
   font-weight: 600;
   color: var(--dr-accent-deep);
 }
@@ -9463,13 +9466,13 @@ button.dr-card-name.is-btn {
 }
 .dr-studio-label {
   margin: 0;
-  font-size: 13.5px;
+  font-size: 15.5px;
   color: var(--dr-grey);
   font-weight: 600;
 }
 .dr-studio-hint {
   margin: 0;
-  font-size: 12.5px;
+  font-size: 14.5px;
   color: var(--dr-grey);
 }
 .dr-studio-photo-row {
@@ -9511,11 +9514,11 @@ button.dr-card-name.is-btn {
   justify-content: center;
   gap: 2px;
   cursor: pointer;
-  font-size: 20px;
+  font-size: 22px;
   line-height: 1;
 }
 .dr-studio-add-label {
-  font-size: 9.5px;
+  font-size: 11.5px;
   font-weight: 600;
   text-align: center;
   padding: 0 4px;
@@ -9557,12 +9560,12 @@ button.dr-card-name.is-btn {
 .dr-studio-item-name {
   margin: 0;
   font-family: var(--dr-serif);
-  font-size: 18px;
+  font-size: 19.5px;
   color: var(--dr-ink);
 }
 .dr-studio-item-meta {
   margin: 0;
-  font-size: 12.5px;
+  font-size: 14.5px;
   color: var(--dr-grey);
 }
 .dr-studio-item-actions {
@@ -9593,7 +9596,7 @@ button.dr-card-name.is-btn {
   .dr-studio-item-actions .dr-btn {
     width: 100%;
     padding: 10px 6px;
-    font-size: 12.5px;
+    font-size: 14.5px;
     line-height: 1.35;
   }
   .dr-studio-shot,
@@ -9604,6 +9607,228 @@ button.dr-card-name.is-btn {
   .dr-studio-bar {
     align-items: stretch;
   }
+}
+.dr-hero-wordmark {
+  direction: ltr;
+  unicode-bidi: isolate;
+  text-transform: uppercase;
+}
+[dir=rtl] .dr-hero-wordmark {
+  letter-spacing: 0.2em;
+}
+[dir=rtl] .dr-home-hero .dr-hero-copy .dr-hero-wordmark {
+  letter-spacing: 0.15em;
+}
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid var(--dr-accent-deep);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+.dr-icon:focus-visible {
+  outline-offset: 0;
+}
+[data-theme=dark] {
+  color-scheme: dark;
+  --dr-bg: #241a1e;
+  --dr-cream: #2e2126;
+  --dr-white: #33242a;
+  --dr-beige: #37272d;
+  --dr-line: #4a343b;
+  --dr-rose-soft: #452d35;
+  --dr-rose-line: #5b3b43;
+  --dr-ink: #f4e8e5;
+  --dr-grey: #c6aeaa;
+  --dr-rose: #d79aa4;
+  --dr-rose-deep: #eab8bf;
+  --dr-accent: #c08f45;
+  --dr-accent-deep: #d8a95e;
+  --dr-accent-press: #a87b3a;
+  --dr-hero-a: #4a3038;
+  --dr-hero-b: #3c262d;
+  --dr-hero-c: #2e1d23;
+}
+[data-theme=dark] body {
+  background: var(--dr-bg);
+  color: var(--dr-ink);
+}
+[data-theme=dark] .dr-hero-wordmark {
+  color: #8f5560;
+}
+[data-theme=dark] .dr-hero-copy .dr-hero-tagline {
+  color: #5f3d3f;
+}
+[data-theme=dark] .dr-hero-copy .dr-hero-sub {
+  color: #7b5852;
+}
+[data-theme=dark] .dr-hero-copy .dr-credit.on-image {
+  color: #5c3937;
+}
+[data-theme=dark] .dr-hero-copy::before {
+  background:
+    radial-gradient(
+      58% 56% at 42% 48%,
+      rgb(255 250 246 / 0.82) 0%,
+      rgb(255 250 246 / 0.55) 46%,
+      rgb(255 250 246 / 0) 76%);
+}
+[data-theme=dark] [dir=rtl] .dr-hero-copy::before {
+  background:
+    radial-gradient(
+      60% 58% at 50% 48%,
+      rgb(255 250 246 / 0.8) 0%,
+      rgb(255 250 246 / 0.5) 48%,
+      rgb(255 250 246 / 0) 76%);
+}
+[data-theme=dark] .dr-home-hero .dr-hero-copy .dr-hero-tagline {
+  color: #4a3436;
+}
+[data-theme=dark] .dr-home-hero .dr-hero-copy .dr-hero-sub {
+  color: #6a4b45;
+}
+[data-theme=dark] .dr-home-hero .dr-hero-copy .dr-credit.on-image {
+  color: #5c3937;
+}
+[data-theme=dark] .dr-home-hero .dr-scene-frame::after {
+  background:
+    linear-gradient(
+      0deg,
+      rgb(255 249 247 / 0.86) 0%,
+      rgb(255 249 247 / 0.55) 42%,
+      rgb(255 249 247 / 0) 100%);
+}
+[data-theme=dark] .dr-btn.is-primary,
+[data-theme=dark] .dr-menu-item.is-auth-solid,
+[data-theme=dark] .dr-account-cta:hover,
+[data-theme=dark] .dr-btn.is-primary:hover {
+  color: #241a1e;
+}
+[data-theme=dark] .dr-btn.is-primary {
+  box-shadow: 0 2px 0 0 rgb(36 26 30 / 0.4), 0 12px 24px -14px rgb(0 0 0 / 0.6);
+}
+[data-theme=dark] .dr-btn.is-quiet {
+  color: var(--dr-ink);
+}
+[data-theme=dark] .dr-btn.is-quiet:hover {
+  background: var(--dr-rose-soft);
+}
+[data-theme=dark] .dr-num,
+[data-theme=dark] .dr-heart,
+[data-theme=dark] .dr-tag {
+  background: rgb(255 253 251 / 0.92);
+  color: #3d3336;
+}
+[data-theme=dark] .dr-heart {
+  color: #8f5560;
+}
+[data-theme=dark] .dr-heart.is-on {
+  background: #b27983;
+  color: #fff;
+}
+[data-theme=dark] .dr-tag.is-last {
+  color: #8a6530;
+}
+[data-theme=dark] .dr-header.is-in-scene {
+  background: rgb(46 33 38 / 0.94);
+}
+[data-theme=dark] .dr-demobar.is-in-scene {
+  background: rgb(46 33 38 / 0.82);
+}
+[data-theme=dark] .dr-scene-head::before {
+  background:
+    linear-gradient(
+      180deg,
+      rgb(36 26 30 / 0.97) 0%,
+      rgb(36 26 30 / 0.94) 44%,
+      rgb(36 26 30 / 0.62) 72%,
+      rgb(36 26 30 / 0) 100%);
+}
+[data-theme=dark] .dr-home-hero,
+[data-theme=dark] .dr-home-hero .dr-scene-frame {
+  background: #2a1d22;
+}
+[data-theme=dark] .dr-menu-panel {
+  box-shadow: 0 22px 46px -26px rgb(0 0 0 / 0.7);
+}
+[data-theme=dark] .dr-menu-item.is-accent:hover,
+[data-theme=dark] .dr-menu-item.is-auth-outline:hover {
+  background: #43302f;
+  color: var(--dr-rose-deep);
+}
+[data-theme=dark] .dr-role.is-on {
+  background: #3c2a31;
+}
+[data-theme=dark] .dr-account-error {
+  color: #ffb0a8;
+}
+[data-theme=dark] .dr-account-card {
+  box-shadow: 0 22px 44px -34px rgb(0 0 0 / 0.8);
+}
+[data-theme=dark] .dr-band {
+  background:
+    linear-gradient(
+      180deg,
+      #33232a 0%,
+      #2a1c22 100%);
+}
+[data-theme=dark] .dr-studio-remove {
+  color: #ffb0a8;
+  border-color: #6b3c43;
+}
+[data-theme=dark] .dr-profile-facts,
+[data-theme=dark] .dr-profile-facts > div {
+  background: var(--dr-white);
+}
+[data-theme=dark] .dr-intro {
+  background:
+    radial-gradient(
+      120% 92% at 50% 4%,
+      #3a2830 0%,
+      #33232a 38%,
+      #2b1d23 68%,
+      #241820 100%);
+}
+[data-theme=dark] .dr-intro::after {
+  border-color: rgb(255 255 255 / 0.14);
+}
+[data-theme=dark] .dr-intro-inner::before {
+  background:
+    radial-gradient(
+      56% 54% at 50% 48%,
+      rgb(58 40 48 / 0.96) 0%,
+      rgb(43 29 35 / 0.86) 46%,
+      rgb(43 29 35 / 0) 78%);
+}
+[data-theme=dark] .dr-intro .dr-credit {
+  color: #d6bdb8;
+}
+[data-theme=dark] .dr-intro-sweep {
+  background:
+    linear-gradient(
+      104deg,
+      rgb(255 255 255 / 0) 36%,
+      rgb(255 240 236 / 0.12) 49%,
+      rgb(255 255 255 / 0) 62%);
+}
+[data-theme=dark] .file-field input,
+[data-theme=dark] .file-field textarea,
+[data-theme=dark] .file-field select,
+[data-theme=dark] .dr-add-field input,
+[data-theme=dark] .dr-add-field select {
+  background: #2b1e23;
+  border-color: var(--dr-line);
+  color: var(--dr-ink);
+}
+[data-theme=dark] .file-field input::placeholder,
+[data-theme=dark] .file-field textarea::placeholder {
+  color: #a48d88;
+}
+.dr-icon-theme {
+  color: var(--dr-ink);
 }
 /*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/
 
@@ -22142,11 +22367,11 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       atelierJoin: "\u062A\u0633\u062C\u064A\u0644 \u0623\u062A\u064A\u0644\u064A\u0647"
     },
     brand: "DRESSLY",
-    wordmark: "\u062F\u0631\u064A\u0633\u0644\u064A",
-    brandSub: "\u062F\u0631\u064A\u0633\u0644\u064A",
+    wordmark: "Dressly",
+    brandSub: "Dressly",
     demoBar: "\u0646\u0645\u0648\u0630\u062C \u062A\u062C\u0631\u064A\u0628\u064A \u0644\u0645\u0634\u0631\u0648\u0639 \u0645\u062F\u0631\u0633\u064A. \u0627\u0644\u0623\u062A\u064A\u0644\u064A\u0647\u0627\u062A \u0648\u0627\u0644\u0641\u0633\u0627\u062A\u064A\u0646 \u0648\u0627\u0644\u0623\u0633\u0639\u0627\u0631 \u0648\u0627\u0644\u0635\u0648\u0631 \u0623\u0645\u062B\u0644\u0629\u060C \u0648\u0645\u0641\u064A\u0634 \u062D\u0633\u0627\u0628\u0627\u062A \u0623\u0648 \u0637\u0644\u0628\u0627\u062A \u062D\u0642\u064A\u0642\u064A\u0629.",
     nav: { dresses: "\u0641\u0633\u0627\u062A\u064A\u0646", bridal: "\u0641\u0633\u0627\u062A\u064A\u0646 \u0632\u0641\u0627\u0641", evening: "\u0641\u0633\u0627\u062A\u064A\u0646 \u0633\u0648\u0627\u0631\u064A\u0647", ateliers: "\u0623\u062A\u064A\u0644\u064A\u0647\u0627\u062A", about: "\u0639\u0646\u0646\u0627" },
-    aria: { search: "\u0628\u062D\u062B", saved: "\u0627\u0644\u0645\u062D\u0641\u0648\u0638\u0629", lang: "\u0627\u0644\u0644\u063A\u0629", menu: "\u0631\u0648\u0627\u0628\u0637 \u0627\u0644\u0645\u0648\u0642\u0639" },
+    aria: { search: "\u0628\u062D\u062B", saved: "\u0627\u0644\u0645\u062D\u0641\u0648\u0638\u0629", lang: "\u0627\u0644\u0644\u063A\u0629", menu: "\u0631\u0648\u0627\u0628\u0637 \u0627\u0644\u0645\u0648\u0642\u0639", themeDark: "\u0627\u0644\u0648\u0636\u0639 \u0627\u0644\u063A\u0627\u0645\u0642", themeLight: "\u0627\u0644\u0648\u0636\u0639 \u0627\u0644\u0641\u0627\u062A\u062D" },
     menu: {
       label: "\u0627\u0644\u0642\u0627\u0626\u0645\u0629",
       title: "\u0631\u0648\u062D\u064A \u0644\u0640",
@@ -22203,9 +22428,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     },
     account: {
       loginTitle: "\u062A\u0633\u062C\u064A\u0644 \u0627\u0644\u062F\u062E\u0648\u0644",
-      loginIntro: "\u0623\u0647\u0644\u0627\u064B \u0628\u064A\u0643\u064A \u062A\u0627\u0646\u064A. \u0627\u062E\u062A\u0627\u0631\u064A \u0625\u0646\u062A\u064A \u0628\u062A\u0633\u062A\u062E\u062F\u0645\u064A \u062F\u0631\u064A\u0633\u0644\u064A \u0625\u0632\u0627\u064A\u060C \u0648\u0628\u0639\u062F\u0647\u0627 \u0633\u062C\u0651\u0644\u064A \u0628\u0627\u0644\u0625\u064A\u0645\u064A\u0644.",
+      loginIntro: "\u0623\u0647\u0644\u0627\u064B \u0628\u064A\u0643\u064A \u062A\u0627\u0646\u064A. \u0627\u062E\u062A\u0627\u0631\u064A \u0625\u0646\u062A\u064A \u0628\u062A\u0633\u062A\u062E\u062F\u0645\u064A Dressly \u0625\u0632\u0627\u064A\u060C \u0648\u0628\u0639\u062F\u0647\u0627 \u0633\u062C\u0651\u0644\u064A \u0628\u0627\u0644\u0625\u064A\u0645\u064A\u0644.",
       signupTitle: "\u0627\u0639\u0645\u0644\u064A \u062D\u0633\u0627\u0628\u0643",
-      signupIntro: "\u062D\u0633\u0627\u0628 \u0648\u0627\u062D\u062F \u0644\u0644\u062A\u0635\u0641\u062D \u0648\u0627\u0644\u062D\u0641\u0638 \u0648\u0627\u0644\u0645\u0642\u0627\u0631\u0646\u0629\u060C \u0623\u0648 \u0644\u0625\u062F\u0627\u0631\u0629 \u0623\u062A\u064A\u0644\u064A\u0647\u0643 \u0639\u0644\u0649 \u062F\u0631\u064A\u0633\u0644\u064A.",
+      signupIntro: "\u062D\u0633\u0627\u0628 \u0648\u0627\u062D\u062F \u0644\u0644\u062A\u0635\u0641\u062D \u0648\u0627\u0644\u062D\u0641\u0638 \u0648\u0627\u0644\u0645\u0642\u0627\u0631\u0646\u0629\u060C \u0623\u0648 \u0644\u0625\u062F\u0627\u0631\u0629 \u0623\u062A\u064A\u0644\u064A\u0647\u0643 \u0639\u0644\u0649 Dressly.",
       roleLabel: "\u0623\u0646\u0627",
       roleCustomer: "\u0639\u0645\u064A\u0644\u0629",
       roleCustomerNote: "\u0627\u062A\u0641\u0631\u062C\u064A \u0648\u0642\u0627\u0631\u0646\u064A \u0648\u0627\u062D\u0641\u0638\u064A \u0641\u0633\u0627\u062A\u064A\u0646 \u0645\u0646 \u0623\u062A\u064A\u0644\u064A\u0647\u0627\u062A \u0641\u064A \u0643\u0644 \u0645\u0635\u0631.",
@@ -22254,7 +22479,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     theme: { toDark: "\u0627\u0644\u0648\u0636\u0639 \u0627\u0644\u0644\u064A\u0644\u064A", toLight: "\u0627\u0644\u0648\u0636\u0639 \u0627\u0644\u0646\u0647\u0627\u0631\u064A", label: "\u0634\u0643\u0644 \u0627\u0644\u0645\u0648\u0642\u0639" },
     langNames: { ar: "\u0639\u0631\u0628\u064A", en: "EN" },
     hero: {
-      wordmark: "\u062F\u0631\u064A\u0633\u0644\u064A",
+      wordmark: "DRESSLY",
       tagline: "\u0641\u0633\u062A\u0627\u0646\u0643 \u0627\u0644\u0645\u062B\u0627\u0644\u064A \u064A\u0628\u062F\u0623 \u0645\u0646 \u0647\u0646\u0627",
       sub: "\u062F\u0648\u0651\u0631\u064A \u2022 \u0642\u0627\u0631\u0646\u064A \u2022 \u0627\u062E\u062A\u0627\u0631\u064A",
       cta: "\u0644\u0627\u0642\u064A \u0641\u0633\u062A\u0627\u0646 \u0623\u062D\u0644\u0627\u0645\u0643",
@@ -22262,7 +22487,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       alt: "\u0639\u0631\u0648\u0633\u0629 \u0628\u0641\u0633\u062A\u0627\u0646 \u0628\u0644\u0648\u0646 \u0627\u0644\u0631\u0648\u0632 \u0648\u0628\u0648\u0643\u064A\u0647 \u0648\u0631\u062F\u060C \u0648\u062C\u0646\u0628\u0647\u0627 \u0633\u062A\u0627\u0646\u062F \u0639\u0644\u064A\u0647 \u0641\u0633\u0627\u062A\u064A\u0646 \u0632\u0641\u0627\u0641"
     },
     intro: {
-      kicker: "\u062F\u0631\u064A\u0633\u0644\u064A",
+      kicker: "DRESSLY",
       name: "DRESSLY",
       line: "\u0641\u0633\u0627\u062A\u064A\u0646 \u0623\u0639\u0631\u0627\u0633 \u0648\u0633\u0648\u0627\u0631\u064A\u0647 \u0645\u0646 \u0623\u062A\u064A\u0644\u064A\u0647\u0627\u062A \u0641\u064A \u0645\u0635\u0631",
       enter: "\u0627\u062F\u062E\u0644\u064A",
@@ -22468,7 +22693,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     brandSub: "Dressly",
     demoBar: "Demo prototype for a school project. The ateliers, dresses, prices and photos are examples. No real accounts and no real orders.",
     nav: { dresses: "Dresses", bridal: "Wedding Dresses", evening: "Evening Dresses", ateliers: "Ateliers", about: "About Us" },
-    aria: { search: "Search", saved: "Saved", lang: "Language", menu: "Site links" },
+    aria: { search: "Search", saved: "Saved", lang: "Language", menu: "Site links", themeDark: "Dark mode", themeLight: "Light mode" },
     menu: {
       label: "Menu",
       title: "Go to",
@@ -25215,8 +25440,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   }
   var SERVICES = buildServices();
   var SERVICE_COPY = {
+    hubTitle: BI("\u062E\u062F\u0645\u0627\u062A \u0627\u0644\u064A\u0648\u0645", "Day-of services"),
     hubIntro: BI(
-      "\u062F\u0631\u064A\u0633\u0644\u064A \u0645\u0634 \u0628\u0633 \u0641\u0633\u0627\u062A\u064A\u0646. \u0645\u064A\u0643\u0628 \u0623\u0631\u062A\u0633\u062A\u060C \u062C\u0632\u0645\u060C \u062A\u0627\u062C\u060C \u0628\u0648\u0643\u064A\u0647\u060C \u062A\u0635\u0648\u064A\u0631\u060C \u0632\u0647\u0648\u0631\u060C \u0634\u0639\u0631\u060C \u062C\u0648\u0627\u0647\u0631\u060C \u0648\u0642\u0627\u0639\u0627\u062A \u2014 \u0643\u0644\u0647 \u0645\u0646 \u0623\u062A\u064A\u0644\u064A\u0647\u0627\u062A \u0648\u0645\u0642\u062F\u0645\u064A \u062E\u062F\u0645\u0629 \u0641\u064A \u0645\u0635\u0631.",
+      "Dressly \u0645\u0634 \u0628\u0633 \u0641\u0633\u0627\u062A\u064A\u0646. \u0645\u064A\u0643\u0628 \u0623\u0631\u062A\u0633\u062A\u060C \u062C\u0632\u0645\u060C \u062A\u0627\u062C\u060C \u0628\u0648\u0643\u064A\u0647\u060C \u062A\u0635\u0648\u064A\u0631\u060C \u0632\u0647\u0648\u0631\u060C \u0634\u0639\u0631\u060C \u062C\u0648\u0627\u0647\u0631\u060C \u0648\u0642\u0627\u0639\u0627\u062A \u2014 \u0643\u0644\u0647 \u0645\u0646 \u0623\u062A\u064A\u0644\u064A\u0647\u0627\u062A \u0648\u0645\u0642\u062F\u0645\u064A \u062E\u062F\u0645\u0629 \u0641\u064A \u0645\u0635\u0631.",
       "Dressly is not only dresses. Makeup artists, shoes, tiaras, bouquets, photography, flowers, hair and venues, all from ateliers and studios across Egypt."
     ),
     teaserKicker: BI("\u0628\u0639\u062F \u0627\u0644\u0641\u0633\u062A\u0627\u0646", "After the dress"),
@@ -25276,7 +25502,10 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   function ServicesHub({ lang, onOpenCategory }) {
     const c = SERVICE_COPY;
     return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("section", { className: "dr-services-hub", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("header", { className: "dr-page-head", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "dr-page-intro", children: t(c.hubIntro, lang) }) }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("header", { className: "dr-page-head", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("h1", { className: "dr-page-title", children: t(c.hubTitle, lang) }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "dr-page-intro", children: t(c.hubIntro, lang) })
+      ] }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "dr-service-tiles is-large", children: SERVICE_CATEGORIES.map((category) => {
         const first = SERVICES.find((service) => service.category === category.key);
         const count = SERVICES.filter((service) => service.category === category.key).length;
@@ -25511,7 +25740,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       errorAbout: "\u0627\u0643\u062A\u0628\u064A \u0633\u0637\u0631\u064A\u0646 \u0639\u0646 \u0627\u0644\u0623\u062A\u064A\u0644\u064A\u0647.",
       errorContact: "\u0627\u0644\u0631\u0642\u0645 \u0644\u0627\u0632\u0645 \u064A\u0643\u0648\u0646 11 \u0631\u0642\u0645 \u0648\u064A\u0628\u062F\u0623 \u0628\u0640 010 \u0623\u0648 011 \u0623\u0648 012 \u0623\u0648 015.",
       dashTitle: "\u0644\u0648\u062D\u0629 \u0627\u0644\u0623\u062A\u064A\u0644\u064A\u0647",
-      dashIntro: "\u0641\u0633\u0627\u062A\u064A\u0646\u0643 \u0627\u0644\u0644\u064A \u0646\u0627\u0632\u0644\u0629 \u0639\u0644\u0649 \u062F\u0631\u064A\u0633\u0644\u064A. \u0636\u064A\u0641\u064A\u060C \u0639\u062F\u0651\u0644\u064A\u060C \u0623\u0648 \u0634\u064A\u0644\u064A \u0641\u064A \u0623\u064A \u0648\u0642\u062A.",
+      dashIntro: "\u0641\u0633\u0627\u062A\u064A\u0646\u0643 \u0627\u0644\u0644\u064A \u0646\u0627\u0632\u0644\u0629 \u0639\u0644\u0649 Dressly. \u0636\u064A\u0641\u064A\u060C \u0639\u062F\u0651\u0644\u064A\u060C \u0623\u0648 \u0634\u064A\u0644\u064A \u0641\u064A \u0623\u064A \u0648\u0642\u062A.",
       yourShop: "\u0623\u062A\u064A\u0644\u064A\u0647\u0643",
       editShop: "\u062A\u0639\u062F\u064A\u0644 \u0628\u064A\u0627\u0646\u0627\u062A \u0627\u0644\u0623\u062A\u064A\u0644\u064A\u0647",
       newDress: "\u0636\u064A\u0641\u064A \u0641\u0633\u062A\u0627\u0646",
@@ -25851,7 +26080,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         photo: draft.photos[0],
         gallery: draft.photos,
         alt: BI(`${draft.name.trim()} \u0645\u0646 ${shop.name}`, `${draft.name.trim()} from ${shop.name}`),
-        note: BI(draft.note.trim() || "\u0645\u0646 \u0623\u062A\u064A\u0644\u064A\u0647 \u0639\u0644\u0649 \u062F\u0631\u064A\u0633\u0644\u064A.", draft.note.trim() || "From an atelier on Dressly."),
+        note: BI(draft.note.trim() || "\u0645\u0646 \u0623\u062A\u064A\u0644\u064A\u0647 \u0639\u0644\u0649 Dressly.", draft.note.trim() || "From an atelier on Dressly."),
         hijab: false,
         credit: BI(shop.name, shop.name)
       };
@@ -26093,6 +26322,12 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("path", { d: "m15.8 15.8 4 4", fill: "none", stroke: "currentColor", strokeWidth: "1.5", strokeLinecap: "round" })
     ] });
   }
+  function ThemeIcon({ dark }) {
+    return dark ? /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("svg", { viewBox: "0 0 24 24", "aria-hidden": "true", focusable: "false", width: "20", height: "20", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("circle", { cx: "12", cy: "12", r: "4.1", fill: "none", stroke: "currentColor", strokeWidth: "1.5" }),
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("path", { d: "M12 3.2v2.1M12 18.7v2.1M3.2 12h2.1M18.7 12h2.1M5.7 5.7l1.5 1.5M16.8 16.8l1.5 1.5M18.3 5.7l-1.5 1.5M7.2 16.8l-1.5 1.5", fill: "none", stroke: "currentColor", strokeWidth: "1.5", strokeLinecap: "round" })
+    ] }) : /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("svg", { viewBox: "0 0 24 24", "aria-hidden": "true", focusable: "false", width: "20", height: "20", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("path", { d: "M20.6 14.4A8.7 8.7 0 0 1 9.6 3.4a8.7 8.7 0 1 0 11 11z", fill: "none", stroke: "currentColor", strokeWidth: "1.5", strokeLinejoin: "round" }) });
+  }
   function UserIcon() {
     return /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("svg", { viewBox: "0 0 24 24", "aria-hidden": "true", focusable: "false", width: "20", height: "20", children: [
       /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("circle", { cx: "12", cy: "8.4", r: "3.7", fill: "none", stroke: "currentColor", strokeWidth: "1.5" }),
@@ -26177,7 +26412,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     }
   }
   var SESSION_KEY = "dressly.session";
+  var ACCOUNT_KEY = "dressly.account";
   var LANG_KEY = "dressly.lang";
+  var THEME_KEY = "dressly.theme";
   function Credit({ lang, className }) {
     const c = COPY[lang];
     return /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("p", { className: className ? "dr-credit " + className : "dr-credit", children: [
@@ -26203,7 +26440,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     website: "",
     about: ""
   };
-  function SiteHeader({ lang, setLang, route, savedCount, savedOnly, account, inScene, onLogout, onSearch, onSaved, onNav, savedNames, favNames, onSection }) {
+  function SiteHeader({ lang, setLang, route, savedCount, savedOnly, account, inScene, onLogout, onSearch, onSaved, onNav, savedNames, favNames, onSection, theme, onToggleTheme }) {
     const c = COPY[lang];
     const p = PAGES[lang];
     const [menuOpen, setMenuOpen] = (0, import_react32.useState)(false);
@@ -26264,6 +26501,18 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
             /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { "aria-hidden": "true", children: "|" }),
             /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("button", { type: "button", "aria-pressed": lang === "en", onClick: () => setLang("en"), children: c.langNames.en })
           ] }),
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
+            "button",
+            {
+              type: "button",
+              className: "dr-icon dr-icon-theme",
+              onClick: onToggleTheme,
+              "aria-label": theme === "dark" ? c.aria.themeLight : c.aria.themeDark,
+              "aria-pressed": theme === "dark",
+              title: theme === "dark" ? c.aria.themeLight : c.aria.themeDark,
+              children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(ThemeIcon, { dark: theme === "dark" })
+            }
+          ),
           /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
             "button",
             {
@@ -27219,7 +27468,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { className: "dr-page-intro", children: p.ateliers.intro })
       ] }),
       /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "dr-atelier-join", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { children: t(BI("\u0639\u0646\u062F\u0643 \u0623\u062A\u064A\u0644\u064A\u0647\u061F \u0633\u062C\u0651\u0644\u064A\u0647 \u0639\u0644\u0649 \u062F\u0631\u064A\u0633\u0644\u064A \u0648\u0636\u064A\u0641\u064A \u0641\u0633\u0627\u062A\u064A\u0646\u0643 \u0628\u0646\u0641\u0633\u0643.", "Run an atelier? Register it on Dressly and list your own dresses."), lang) }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { children: t(BI("\u0639\u0646\u062F\u0643 \u0623\u062A\u064A\u0644\u064A\u0647\u061F \u0633\u062C\u0651\u0644\u064A\u0647 \u0639\u0644\u0649 Dressly \u0648\u0636\u064A\u0641\u064A \u0641\u0633\u0627\u062A\u064A\u0646\u0643 \u0628\u0646\u0641\u0633\u0643.", "Run an atelier? Register it on Dressly and list your own dresses."), lang) }),
         /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("button", { type: "button", className: "dr-btn is-primary", onClick: () => onGo("/atelier-join"), children: t(BI("\u0633\u062C\u0651\u0644\u064A \u0623\u062A\u064A\u0644\u064A\u0647\u0643", "Register your atelier"), lang) })
       ] }),
       /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { className: "dr-atelier-list", children: ATELIERS.map((atelier) => {
@@ -27624,7 +27873,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         rating: 5,
         photo: allDresses()[0].photo,
         gallery: [allDresses()[0].photo],
-        blurb: BI("\u062D\u0627\u062C\u0629 \u062C\u062F\u064A\u062F\u0629 \u0645\u0646 \u0627\u0644\u0623\u062A\u064A\u0644\u064A\u0647 \u0639\u0644\u0649 \u062F\u0631\u064A\u0633\u0644\u064A.", "A new item from the atelier on Dressly."),
+        blurb: BI("\u062D\u0627\u062C\u0629 \u062C\u062F\u064A\u062F\u0629 \u0645\u0646 \u0627\u0644\u0623\u062A\u064A\u0644\u064A\u0647 \u0639\u0644\u0649 Dressly.", "A new item from the atelier on Dressly."),
         includes: [],
         contact: "+20 100 123 4567",
         instagram: "demo.atelier.1",
@@ -27686,7 +27935,20 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     };
     const initialPath = sentPath || (typeof window !== "undefined" && window.location ? window.location.pathname : shimRoute.split("?")[0] || "/");
     const cleanPath = stripBase(initialPath);
-    const startRoute = KNOWN.find((path) => cleanPath === path || cleanPath.startsWith(path + "/")) ?? "/";
+    const foundRoute = KNOWN.find((path) => cleanPath === path || cleanPath.startsWith(path + "/")) ?? "/";
+    const pathParts = cleanPath.split("/").filter(Boolean);
+    const partId = (index) => {
+      if (!pathParts[index]) return null;
+      try {
+        return decodeURIComponent(pathParts[index]);
+      } catch (error) {
+        return pathParts[index];
+      }
+    };
+    const initialDressId = foundRoute === "/dress" ? partId(1) : null;
+    const initialAtelierId = foundRoute === "/atelier" ? partId(1) : null;
+    const initialServiceId = foundRoute === "/service" ? partId(1) : null;
+    const startRoute = foundRoute === "/dress" && !initialDressId ? "/dresses" : foundRoute === "/atelier" && !initialAtelierId ? "/ateliers" : foundRoute === "/service" && !initialServiceId ? "/services" : foundRoute;
     const urlFor = (path) => basePath + (path === "/" ? "/" : path);
     const query = (typeof window !== "undefined" && window.location ? window.location.search : "") + shimRoute;
     const [lang, setLangState] = (0, import_react32.useState)(() => {
@@ -27698,21 +27960,33 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       writeStored(LANG_KEY, next);
       setLangState(next);
     };
+    const [theme, setThemeState] = (0, import_react32.useState)(() => readStored(THEME_KEY) === "dark" ? "dark" : "light");
+    const setTheme = (next) => {
+      writeStored(THEME_KEY, next);
+      setThemeState(next);
+    };
+    const toggleTheme = () => setTheme(theme === "dark" ? "light" : "dark");
+    (0, import_react32.useEffect)(() => {
+      if (typeof document === "undefined") return;
+      document.documentElement.dataset.theme = theme;
+      const meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute("content", theme === "dark" ? "#241a1e" : "#b27983");
+    }, [theme]);
     const [route, setRoute] = (0, import_react32.useState)(startRoute);
     const [filters, setFilters] = (0, import_react32.useState)(EMPTY_FILTERS);
     const [sort, setSort] = (0, import_react32.useState)("newest");
     const [filtersOpen, setFiltersOpen] = (0, import_react32.useState)(false);
     const [saved, setSaved] = (0, import_react32.useState)([]);
     const [favAteliers, setFavAteliers] = (0, import_react32.useState)([]);
-    const [selectedId, setSelectedId] = (0, import_react32.useState)(null);
-    const [atelierFocus, setAtelierFocus] = (0, import_react32.useState)(null);
+    const [selectedId, setSelectedId] = (0, import_react32.useState)(initialDressId);
+    const [atelierFocus, setAtelierFocus] = (0, import_react32.useState)(initialAtelierId);
     const introOff = /[?&]intro=0/.test(query) || startRoute !== "/";
     const [entered, setEntered] = (0, import_react32.useState)(introOff);
     const [account, setAccount] = (0, import_react32.useState)(null);
     const [token, setToken] = (0, import_react32.useState)("");
     const [profile, setProfile] = (0, import_react32.useState)(EMPTY_PROFILE);
     const [serviceCategory, setServiceCategory] = (0, import_react32.useState)(null);
-    const [serviceFocus, setServiceFocus] = (0, import_react32.useState)(null);
+    const [serviceFocus, setServiceFocus] = (0, import_react32.useState)(() => initialServiceId ? SERVICES.find((entry) => entry.id === initialServiceId) ?? null : null);
     const [extraServices, setExtraServices] = (0, import_react32.useState)([]);
     const [shop, setShop] = (0, import_react32.useState)(() => loadShop());
     const [ownDresses, setOwnDresses] = (0, import_react32.useState)(() => loadDresses());
@@ -27725,12 +27999,36 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     useClickSound(CLICK_LEVEL);
     (0, import_react32.useEffect)(() => {
       const saved2 = readStored(SESSION_KEY);
-      if (!saved2 || !apiReady()) return;
+      const restoreLocal = () => {
+        const local = readStored(ACCOUNT_KEY);
+        if (!local) return;
+        try {
+          const me3 = JSON.parse(local);
+          if (me3 && me3.email && me3.role) {
+            setAccount(me3);
+            setProfile((prev) => ({ ...prev, name: me3.name, email: me3.email, phone: me3.phone || prev.phone, address: me3.address || prev.address, atelierPhone: me3.atelierPhone || prev.atelierPhone }));
+          }
+        } catch {
+          writeStored(ACCOUNT_KEY, "");
+        }
+      };
+      if (!apiReady()) {
+        restoreLocal();
+        return;
+      }
+      if (!saved2) {
+        restoreLocal();
+        return;
+      }
       let live = true;
       void apiMe(saved2).then((answer) => {
         if (!live) return;
         if (!answer.ok) {
-          if (answer.error !== "offline") writeStored(SESSION_KEY, "");
+          if (answer.error === "offline") {
+            restoreLocal();
+            return;
+          }
+          writeStored(SESSION_KEY, "");
           return;
         }
         const me3 = answer.account;
@@ -27764,10 +28062,12 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         setToken(nextToken);
         writeStored(SESSION_KEY, nextToken);
       }
+      writeStored(ACCOUNT_KEY, JSON.stringify(next));
       go2(next.role === "atelier" ? "/dashboard" : "/dresses");
     };
     const logout = () => {
       writeStored(SESSION_KEY, "");
+      writeStored(ACCOUNT_KEY, "");
       setToken("");
       setAccount(null);
       setProfile(EMPTY_PROFILE);
@@ -27801,9 +28101,15 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         historyOk.current = false;
       }
       const onPop = () => {
-        const previous = navStack.current.pop();
-        setRoute(previous === void 0 ? "/" : previous);
-        setSelectedId(null);
+        navStack.current.pop();
+        const here = stripBase(window.location && window.location.pathname || "/");
+        const hit = KNOWN.find((path) => here === path || here.startsWith(path + "/")) ?? "/";
+        const parts = here.split("/").filter(Boolean);
+        const id2 = parts[1] ? decodeURIComponent(parts[1]) : null;
+        setSelectedId(hit === "/dress" ? id2 : null);
+        setAtelierFocus(hit === "/atelier" ? id2 : null);
+        setServiceFocus(hit === "/service" ? SERVICES.find((entry) => entry.id === id2) ?? null : null);
+        setRoute(hit === "/dress" && !id2 ? "/dresses" : hit === "/atelier" && !id2 ? "/ateliers" : hit === "/service" && !id2 ? "/services" : hit);
       };
       window.addEventListener("popstate", onPop);
       return () => window.removeEventListener("popstate", onPop);
@@ -27827,7 +28133,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       setSelectedId(null);
     };
     const go2 = (next) => {
-      if (next !== route) {
+      const page = next.startsWith("/atelier/") ? "/atelier" : next.startsWith("/dress/") ? "/dress" : next.startsWith("/service/") ? "/service" : next;
+      if (page !== route) {
         navStack.current.push(route);
         if (historyOk.current) {
           try {
@@ -27837,19 +28144,33 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
           }
         }
       }
-      if (next.startsWith("/atelier/")) {
-        setAtelierFocus(next.slice("/atelier/".length));
+      if (page === "/atelier") {
+        setAtelierFocus(next.startsWith("/atelier/") ? next.slice("/atelier/".length) : null);
         setRoute("/atelier");
+      } else if (page === "/dress") {
+        setSelectedId(next.startsWith("/dress/") ? next.slice("/dress/".length) : null);
+        setRoute("/dress");
+      } else if (page === "/service") {
+        const id2 = next.startsWith("/service/") ? next.slice("/service/".length) : "";
+        setServiceFocus(SERVICES.find((entry) => entry.id === id2) ?? null);
+        setRoute("/service");
       } else {
         if (next === "/ateliers") setAtelierFocus(null);
         setRoute(next);
       }
-      if (next !== "/dress") setSelectedId(null);
+      if (page !== "/dress") setSelectedId(null);
       if (typeof window !== "undefined" && typeof window.scrollTo === "function") window.scrollTo({ top: 0, behavior: "smooth" });
     };
     const openDress = (id2) => {
       setSelectedId(id2);
       setRoute("/dress");
+      if (historyOk.current) {
+        try {
+          window.history.pushState({ dr: "/dress/" + id2 }, "", urlFor("/dress/" + id2));
+        } catch (error) {
+          historyOk.current = false;
+        }
+      }
       if (typeof window !== "undefined" && typeof window.scrollTo === "function") window.scrollTo({ top: 0, behavior: "smooth" });
     };
     const toggleFav = (id2) => {
@@ -27946,6 +28267,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
               route,
               savedCount: saved.length,
               savedOnly: route === "/saved",
+              theme,
+              onToggleTheme: toggleTheme,
               account,
               onLogout: logout,
               onSearch: search,
@@ -27980,6 +28303,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
                   route,
                   savedCount: saved.length,
                   savedOnly: route === "/saved",
+                  theme,
+                  onToggleTheme: toggleTheme,
                   account,
                   inScene: true,
                   onLogout: logout,
@@ -28025,7 +28350,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
             extra: extraServices,
             onOpen: (service) => {
               setServiceFocus(service);
-              go2("/service");
+              go2("/service/" + service.id);
             },
             onBack: () => {
               setServiceCategory(null);
@@ -28108,6 +28433,11 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
 
   // src/main.tsx
   var import_jsx_runtime30 = __toESM(require_jsx_runtime());
+  try {
+    const saved = window.localStorage.getItem("dressly.theme");
+    if (saved === "dark" || saved === "light") document.documentElement.dataset.theme = saved;
+  } catch (error) {
+  }
   (0, import_client.createRoot)(document.getElementById("root")).render(/* @__PURE__ */ (0, import_jsx_runtime30.jsx)(FileRouter, { children: /* @__PURE__ */ (0, import_jsx_runtime30.jsx)(App, {}) }));
 })();
 /*! Bundled license information:
